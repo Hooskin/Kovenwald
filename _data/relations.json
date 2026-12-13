@@ -11,38 +11,38 @@
     {
       "name": "Luminelle",
       "url": "/personnages/luminelle/",
-      "levels": [
-        "Familiarité",
-        "Connaissance",
-        "Connaissance",
-        "Connaissance",
-        "Connaissance",
-        "Connaissance"
-      ]
+      "levels": {
+        "Edith": "Familiarité",
+        "Grey": "Connaissance",
+        "Horace": "Connaissance",
+        "Kernos": "Connaissance",
+        "Tifa": "Connaissance",
+        "Voll": "Connaissance"
+      }
     },
     {
       "name": "Rhin",
       "url": "/personnages/rhin/",
-      "levels": [
-        "Inconnu",
-        "Connaissance",
-        "Inconnu",
-        "Inconnu",
-        "Inconnu",
-        "Inconnu"
-      ]
+      "levels": {
+        "Edith": "Inconnu",
+        "Grey": "Connaissance",
+        "Horace": "Inconnu",
+        "Kernos": "Inconnu",
+        "Tifa": "Inconnu",
+        "Voll": "Inconnu"
+      }
     },
     {
       "name": "Mavren Contretemps",
       "url": "/personnages/mavren/",
-      "levels": [
-        "Inconnu",
-        "Inconnu",
-        "Inconnu",
-        "Inconnu",
-        "Inconnu",
-        "Inconnu"
-      ]
+      "levels": {
+        "Edith": "Inconnu",
+        "Grey": "Inconnu",
+        "Horace": "Inconnu",
+        "Kernos": "Inconnu",
+        "Tifa": "Inconnu",
+        "Voll": "Inconnu"
+      }
     }
   ]
 }

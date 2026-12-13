@@ -3,6 +3,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import json
 import hashlib
+from html import escape
 import re
 root = Path("_site")
 nav = json.loads(Path("_data/codex_nav.json").read_text())
@@ -74,7 +75,7 @@ assert not list(root.rglob('evensong-*'))
 assert not (root/'docs').exists()
 directory = (root/'personnages/index.html').read_text(encoding='utf-8')
 assert directory.count('<details class="entry-disclosure">') == 7
-assert directory.count('class="relation-card"') == 18
+assert directory.count('class="relation-card"') == sum(len(row['levels']) for row in json.loads(Path('_data/relations.json').read_text())['entries'])
 assert 'Présentation issue du Campaign Frame' not in (root/'monde/index.html').read_text(encoding='utf-8')
 assert not (root/'relations/index.html').exists()
 assert 'Rumeurs</span>' not in directory
@@ -89,8 +90,12 @@ assert '<h1>Le monde</h1>' in (root/'monde/index.html').read_text(encoding='utf-
 relations = json.loads(Path('_data/relations.json').read_text())
 allowed = {'Inconnu','Connaissance','Familiarité','Confiance','Confidence','Attachement','Lien profond'}
 for row in relations['entries']:
-    assert len(row['levels']) == len(relations['players'])
-    assert set(row['levels']) <= allowed
+    assert isinstance(row['levels'], dict), row['name']
+    assert set(row['levels']) <= set(relations['players']), row['name']
+    assert set(row['levels'].values()) <= allowed, row['name']
     assert (root/row['url'].strip('/')/'index.html').is_file()
-    assert (root/row['url'].strip('/')/'index.html').read_text(encoding='utf-8').count('class="relation-card"') == 6
+    rendered = (root/row['url'].strip('/')/'index.html').read_text(encoding='utf-8')
+    assert rendered.count('class="relation-card"') == len(row['levels'])
+    for player, level in row['levels'].items():
+        assert f'<span class="relation-name">{escape(player)}</span><span class="relation-level">{escape(level)}</span>' in rendered, (row['name'], player, level)
 print("Codex : pages, liens, glyphes, relations et exclusions vérifiés.")

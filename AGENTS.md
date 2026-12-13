@@ -38,3 +38,5 @@
 - Rendre compte des tests non effectués, des limites, des choix non imposés et des incohérences sans inventer de résultat.
 
 - Le contenu destiné aux joueurs ne doit pas contenir de commentaires éditoriaux, de références aux fichiers de préparation ni d'explications sur les anciennes mécaniques ; réserver ces précisions à la documentation du dépôt. Les relations sont intégrées aux fiches des PNJ, sous forme de paliers qualitatifs (jamais de scores exacts), y compris dans les descriptions dépliées. Ne pas réintroduire de rubrique générale Relations. Le catalogue s'intitule Objets.
+
+- Dans `_data/relations.json`, `levels` est un objet indexé par nom de PJ, jamais un tableau positionnel. `players` détermine uniquement l’ordre d’affichage. Une relation absente n’est pas assimilée à un niveau « Inconnu ». Sources : https://jekyllrb.com/docs/datafiles/ et https://shopify.github.io/liquid/basics/types/ .

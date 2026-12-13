@@ -5,7 +5,8 @@
 {% assign levels = "Inconnu|Connaissance|Familiarité|Confiance|Confidence|Attachement|Lien profond" | split: "|" %}
 <div class="relation-grid">
 {% for player in site.data.relations.players %}
-  {% assign level = relation.levels[forloop.index0] %}
+  {% assign level = relation.levels[player] %}
+  {% unless level %}{% continue %}{% endunless %}
   {% assign rank = 0 %}
   {% for name in levels %}{% if name == level %}{% assign rank = forloop.index0 %}{% endif %}{% endfor %}
   <div class="relation-card"><span class="relation-name">{{ player | escape }}</span><span class="relation-level">{{ level | escape }}</span><span class="relation-steps" aria-hidden="true">{% for step in (1..6) %}<span{% if step <= rank %} class="reached"{% endif %}></span>{% endfor %}</span></div>
