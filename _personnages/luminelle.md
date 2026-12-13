@@ -5,7 +5,7 @@ back: /personnages/
 permalink: /personnages/luminelle/
 title: "Luminelle"
 summary: "Dite l’Oiseau-Moqueur, cette fée dirige une troupe itinérante dont elle est aussi l’une des danseuses."
-tags: ["Troupe","Fée"]
+tags: ["Troupe de l’Oiseau Moqueur","Fée","Sorcière"]
 icon: player
 order: 1
 ---

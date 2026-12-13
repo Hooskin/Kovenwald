@@ -12,5 +12,3 @@ Lorsque les royaumes se fragilisent, des créatures monstrueuses appelées Cauch
 ## Ton et ambiance
 
 Merveilleux, théâtral, mélancolique, étrange, coloré, humour noir et poétique.
-
-*Présentation issue du Campaign Frame, limitée au prémisse du monde ; les anciennes mécaniques du PDF ne sont pas reprises.*

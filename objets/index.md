@@ -1,8 +1,8 @@
 ---
 layout: codex
-title: "Objets et indices"
+title: "Objets"
 section: objets
 permalink: /objets/
 ---
 
-{% include codex-list.html entries=site.objets empty="Le catalogue sera complété avec les objets et indices validés par le MJ." %}
+{% include codex-list.html entries=site.objets empty="Aucun objet répertorié pour le moment." %}

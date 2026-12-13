@@ -22,6 +22,27 @@ bundle exec jekyll serve
 
 Le site généré se trouve dans `_site`. La CI vérifie le build, les fiches, les liens locaux et la syntaxe du filtre.
 
+## Modifier les relations
+
+Dans `_data/relations.json`, chaque PNJ est identifié par son URL et ses niveaux de relation sont associés aux noms des PJ. Exemple :
+
+```json
+{
+  "name": "Luminelle",
+  "url": "/personnages/luminelle/",
+  "levels": {
+    "Edith": "Familiarité",
+    "Grey": "Connaissance",
+    "Horace": "Connaissance",
+    "Kernos": "Connaissance",
+    "Tifa": "Connaissance",
+    "Voll": "Connaissance"
+  }
+}
+```
+
+La liste `players` fixe seulement l’ordre d’affichage. Niveaux autorisés : Inconnu, Connaissance, Familiarité, Confiance, Confidence, Attachement, Lien profond. Ne jamais publier les scores numériques privés. Une clé absente n’est pas un niveau Inconnu.
+
 ## Crédits techniques
 
 Le modèle de site provient de [just-the-docs-template](https://github.com/just-the-docs/just-the-docs-template), sous licence MIT. Le workflow de déploiement s'inspire des [starter workflows de GitHub](https://github.com/actions/starter-workflows), dont les [conditions MIT](https://github.com/actions/starter-workflows/blob/main/LICENSE) restent applicables aux éléments concernés.

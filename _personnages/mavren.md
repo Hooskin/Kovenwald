@@ -5,7 +5,7 @@ back: /personnages/
 permalink: /personnages/mavren/
 title: "Mavren Contretemps"
 summary: "Une barde orque itinérante et compositrice, toujours à l’écoute de nouveaux rythmes."
-tags: ["Artiste","Voyageuse"]
+tags: ["Voyageuse"]
 icon: player
 order: 3
 ---
