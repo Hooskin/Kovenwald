@@ -27,7 +27,7 @@ concurrency:
 jobs:
   # Build job
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -47,6 +47,12 @@ jobs:
           JEKYLL_ENV: production
       - name: Validate exact deployment artifact
         run: python3 .github/scripts/check-codex.py
+      - name: Install browser test dependencies
+        run: |
+          python3 -m pip install playwright==1.60.0
+          python3 -m playwright install --with-deps chromium
+      - name: Exercise browser navigation before publishing
+        run: python3 .github/scripts/check-browser.py
       - name: Upload artifact
         # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v5
@@ -62,3 +68,27 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+
+      - name: Verify the publicly served home and world pages
+        env:
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          set -eu
+          base="${SITE_URL%/}"
+          for path in "/" "/monde/" "/?v=3" "/monde/?v=3" "/index.html" "/monde/index.html"; do
+            echo "Checking $base$path"
+            ok=0
+            for attempt in 1 2 3 4 5 6; do
+              if curl --fail --silent --show-error --location --max-time 20 -H 'Cache-Control: no-cache' -D /tmp/kovenwald-headers "$base$path" -o /tmp/kovenwald-page && grep -q 'name="kovenwald-layout" content="wiki-3"' /tmp/kovenwald-page; then
+                if [[ "$path" == /monde/* ]]; then
+                  grep -q '<h1>Le monde</h1>' /tmp/kovenwald-page && ok=1
+                else
+                  grep -q 'id="welcome">Bienvenue à Kovenwald' /tmp/kovenwald-page && ok=1
+                fi
+                if [ "$ok" = 1 ]; then break; fi
+              fi
+              sleep 10
+            done
+            cat /tmp/kovenwald-headers
+            test "$ok" = 1
+          done
