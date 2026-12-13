@@ -13,7 +13,7 @@ Polices variables WOFF2, sous-ensemble latin (français compris), hébergées lo
 
 ## Palette
 
-Logo fourni par l’auteur : `assets/images/kovenwald-logo.svg` (557 × 136), noir, carmin #CB324F, ocre #CB8B32 et argent #D1D1D6. La version d’origine est conservée ; l’emblème circulaire isolé sert de favicon et de marque de navigation.
+Logo fourni par l’auteur : `assets/images/kovenwald-logo.svg` (549 × 128, sans ombre portée), noir, carmin #CB324F, ocre #CB8B32 et argent #D1D1D6. La version sans ombre portée fournie par l’auteur est conservée ; l’emblème circulaire isolé sert de favicon et de marque de navigation.
 
 Palette d’interface proposée à partir du logo : fond #E6DFE0 ; papier #FAF7F4 ; surface #F0E9E7 ; anthracite #211B22 ; sommaire #33242E ; bandeaux #442231 → #74243A ; carmin fonctionnel #92233D ; ocre foncé #69420F ; accent métallique #A06A26 ; texte #29232A ; titres #70213A ; bordures #96838B. Les couleurs sémantiques de réussite, échec et conditions sont conservées.
 
