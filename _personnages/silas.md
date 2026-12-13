@@ -8,6 +8,8 @@ summary: "Un homme identifié comme chasseur de sorcières, au sujet duquel le g
 tags: ["Chasseurs de sorcières"]
 icon: player
 order: 4
+sessions: ["Session III — Vagabond (conversation entendue)"]
+trivia: []
 ---
 
 Silas appartient à ceux que l’on appelle les Chasseurs de Sorcières.

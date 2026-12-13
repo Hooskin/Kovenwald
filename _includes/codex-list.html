@@ -12,7 +12,7 @@
     </summary>
     <div class="entry-expanded">
       {{ entry.content | markdownify }}
-      {% if entry.section == 'personnages' %}{% include npc-relations.html url=entry.url %}{% endif %}
+      {% if entry.section == 'personnages' %}{% include npc-extras.html npc=entry %}{% endif %}
       <p class="entry-permalink"><a href="{{ entry.url | relative_url }}">Ouvrir la fiche de {{ entry.title | escape }}</a></p>
     </div>
   </details>

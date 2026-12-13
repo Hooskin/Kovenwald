@@ -8,6 +8,8 @@ summary: "Une barde orque itinérante et compositrice, toujours à l’écoute d
 tags: ["Voyageuse"]
 icon: player
 order: 3
+sessions: ["Session II — Préparation"]
+trivia: []
 ---
 
 Mavren Contretemps est une barde orque qui parcourt les routes de Kovenwald en quête de nouvelles mélodies.

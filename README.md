@@ -43,6 +43,19 @@ Dans `_data/relations.json`, chaque PNJ est identifié par son URL et ses niveau
 
 La liste `players` fixe seulement l’ordre d’affichage. Niveaux autorisés : Inconnu, Connaissance, Familiarité, Confiance, Confidence, Attachement, Lien profond. Ne jamais publier les scores numériques privés. Une clé absente n’est pas un niveau Inconnu.
 
+## Apparitions et trivia
+
+Dans le front matter YAML de chaque fichier `_personnages/*.md`, `sessions` et `trivia` sont des listes de textes. Exemple :
+
+```yaml
+sessions:
+  - "Session I — La Troupe"
+  - "Session II — Préparation"
+trivia: []
+```
+
+Une liste `trivia` vide affiche « Pas de trivia... ». Les entrées renseignées s’affichent à la fois dans la fiche et dans le répertoire déplié. Les relations restent dans `_data/relations.json`.
+
 ## Crédits techniques
 
 Le modèle de site provient de [just-the-docs-template](https://github.com/just-the-docs/just-the-docs-template), sous licence MIT. Le workflow de déploiement s'inspire des [starter workflows de GitHub](https://github.com/actions/starter-workflows), dont les [conditions MIT](https://github.com/actions/starter-workflows/blob/main/LICENSE) restent applicables aux éléments concernés.

@@ -8,6 +8,8 @@ summary: "Selon les rumeurs, Abichéla, la précédente Sorcière du Blé, aurai
 tags: ["Sorcière"]
 icon: hood
 order: 6
+sessions: ["Session II — Préparation (mention)"]
+trivia: []
 ---
 
 Bien avant que Tareisa ne règne sur les Plaines des Herbes Dorées, une autre Sorcière veillait sur ces terres. Elle se nommait Abichéla.
