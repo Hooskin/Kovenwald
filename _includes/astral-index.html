@@ -1,0 +1,5 @@
+{% for chapter in site.data.book %}
+  {% assign roman = '' %}
+  {% case chapter.id %}{% when 'accueil' %}{% assign roman = '00' %}{% when 'principes-du-jeu' %}{% assign roman = 'I' %}{% when 'creer-un-personnage' %}{% assign roman = 'II' %}{% when 'ressources-et-repos' %}{% assign roman = 'III' %}{% when 'combat' %}{% assign roman = 'IV' %}{% when 'equipement-et-aptitudes' %}{% assign roman = 'V' %}{% when 'voyage' %}{% assign roman = 'VI' %}{% endcase %}
+  <li class="ev-nav-level-{{ chapter.level }}"><a href="#{{ chapter.id }}"><span class="ev-astral-index-number" aria-hidden="true">{{ roman | default: '·' }}</span><span>{{ chapter.title }}</span></a></li>
+{% endfor %}

@@ -1,0 +1,19 @@
+{% if include.hidden %}
+<div id="ev-glossary-data" hidden>
+{% else %}
+<h2 id="glossaire">Glossaire</h2>
+
+<p>Retrouvez les termes du livre et leurs définitions. Les mots en vieil or ouvrent également une définition au fil de votre lecture.</p>
+
+<div class="ev-glossary-search" hidden><label for="ev-glossary-query">Rechercher un terme</label><input id="ev-glossary-query" type="search" placeholder="PC, Gel, tir rectiligne…" autocomplete="off"><span id="ev-glossary-status" role="status"></span></div>
+
+<div id="ev-glossary-data" class="ev-glossary-index">
+{% endif %}
+{% for term in site.data.glossary %}
+<article class="ev-glossary-entry" id="glossaire-{{ term.id }}" data-term="{{ term.id }}" data-glyph="{{ term.glyph }}" data-aliases="{{ term.aliases | jsonify | escape }}" data-exact="{{ term.exact }}" data-definition-scopes="{{ term.definitionScopes | jsonify | escape }}">
+  <h3>{% include rule-icon.html glyph=term.glyph %}<span class="ev-glossary-name">{{ term.name | escape }}</span></h3>
+  <p class="ev-glossary-definition">{{ term.definition | escape }}</p>
+  <a class="ev-glossary-rule" href="{{ '/' | relative_url }}#{{ term.anchor }}">Consulter la règle complète</a>
+</article>
+{% endfor %}
+</div>

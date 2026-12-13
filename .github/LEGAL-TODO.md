@@ -1,0 +1,8 @@
+# Mentions légales : vérifications restant à faire
+
+- Le projet est personnel, gratuit et non commercial, selon l'auteur. Vérifier la qualification juridique de l'éditeur et les renseignements d'identification transmis à l'hébergeur si l'auteur souhaite rester anonyme (LCEN art. 1-1). Confirmer l'entité d'hébergement applicable et ses coordonnées. Ne pas publier de coordonnées privées sans autorisation.
+- La commercialisation des contenus originaux protégés d'Evensong n'est pas autorisée par les nouvelles conditions. La notice MIT héritée du template reste intacte ; le README précise sa portée sans prétendre annuler les droits éventuellement accordés antérieurement. Faire vérifier la portée historique des licences et les droits sur les illustrations et emprunts, notamment les éventuels contenus tiers. Ne pas modifier le dépôt VTT sans demande.
+- Revue du code source : aucun mécanisme de cookie, de stockage persistant, de mesure d'audience ou de collecte dans les scripts propres au site examinés. Restent à vérifier les réponses HTTP et les requêtes réseau du site effectivement déployé. GitHub Pages indique conserver les IP pour la sécurité.
+- Cette page ne constitue pas une validation complète de conformité juridique.
+
+Sources : https://www.legifrance.gouv.fr/affichTexteArticle.do?idArticle=LEGIARTI000049568614 ; https://www.cnil.fr/fr/cookies-et-autres-traceurs/que-dit-la-loi ; https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages ; https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository

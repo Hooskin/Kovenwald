@@ -1,0 +1,23 @@
+---
+layout: table_wrappers
+---
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-book.css' | relative_url }}?v=voyage-1">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-astral.css' | relative_url }}?v=voyage-1">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-typography.css' | relative_url }}?v=voyage-1">
+</head>
+<body class="ev-book ev-astral ev-astral-standalone">
+  {% include astral-topbar.html %}
+  <main class="main-content ev-book-content ev-astral-subpage" id="main-content">
+    <a class="ev-creation-back" href="{{ '/' | relative_url }}#accueil">← Retour au livre de règles</a>
+    {{ content }}
+    <footer class="ev-book-footer"><a href="{{ '/' | relative_url }}#accueil">Retour au livre de règles</a> · <a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales</a></footer>
+  </main>
+</body>
+</html>

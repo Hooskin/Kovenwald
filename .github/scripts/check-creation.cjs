@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict');
+const {initial,sum,remaining,hp,setValue}=require('../../assets/js/evensong-creation.js');
+let v=initial();
+assert.equal(remaining(v),140);
+assert.equal(hp(v),29);
+v=setValue(v,1,65);assert.equal(hp(v),31);assert.equal(remaining(v),115);
+v=setValue(v,0,1);assert.equal(v[0],30);assert.equal(remaining(v),125);
+v=setValue(v,2,100);assert.equal(v[2],80);
+for(let i=0;i<6;i++)v=setValue(v,i,80);
+assert.equal(sum(v),380);assert.equal(remaining(v),0);assert.ok(v.every(n=>n>=30&&n<=80));
+const lower=setValue(v,0,30);assert.ok(remaining(lower)>0);
+assert.deepEqual(setValue(lower,1,NaN),lower);
+assert.deepEqual(initial(),[40,40,40,40,40,40]);
+console.log('Creation: bounds, budget, refunds and HP verified');

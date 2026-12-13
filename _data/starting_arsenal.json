@@ -1,0 +1,342 @@
+[
+  {
+    "id": "force",
+    "name": "Force",
+    "glyph": "muscle-up",
+    "weapons": [
+      {
+        "name": "Épée longue",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "sword"
+      },
+      {
+        "name": "Espadon",
+        "slots": 5,
+        "damage": 15,
+        "hands": 2,
+        "glyph": "broadsword"
+      },
+      {
+        "name": "Hache de guerre",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "axe"
+      },
+      {
+        "name": "Grande hache",
+        "slots": 4,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "battered-axe"
+      },
+      {
+        "name": "Masse",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "spiked-mace"
+      },
+      {
+        "name": "Marteau de guerre",
+        "slots": 4,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "large-hammer"
+      },
+      {
+        "name": "Hallebarde",
+        "slots": 5,
+        "damage": 15,
+        "hands": 2,
+        "glyph": "halberd"
+      },
+      {
+        "name": "Lance",
+        "slots": 4,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "spear-head"
+      },
+      {
+        "name": "Armes de poing",
+        "slots": 2,
+        "damage": 6,
+        "hands": 1,
+        "glyph": "hand"
+      }
+    ]
+  },
+  {
+    "id": "vitalite",
+    "name": "Vitalité",
+    "glyph": "hearts",
+    "weapons": [
+      {
+        "name": "Bouclier offensif",
+        "slots": 2,
+        "damage": 6,
+        "hands": 1,
+        "glyph": "shield"
+      },
+      {
+        "name": "Bouclier lourd",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "heavy-shield"
+      },
+      {
+        "name": "Pavois",
+        "slots": 4,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "heavy-shield"
+      },
+      {
+        "name": "Armes de pugilat",
+        "slots": 2,
+        "damage": 6,
+        "hands": 1,
+        "glyph": "hand"
+      }
+    ]
+  },
+  {
+    "id": "intelligence",
+    "name": "Intelligence",
+    "glyph": "book",
+    "weapons": [
+      {
+        "name": "Baguette",
+        "slots": 2,
+        "damage": 6,
+        "hands": 1,
+        "glyph": "fairy-wand"
+      },
+      {
+        "name": "Sceptre",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "crystal-wand"
+      },
+      {
+        "name": "Bâton magique",
+        "slots": 4,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "crystal-wand"
+      },
+      {
+        "name": "Grimoire",
+        "slots": 4,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "book"
+      },
+      {
+        "name": "Orbe",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "crystal-ball"
+      },
+      {
+        "name": "Catalyseur arcanique",
+        "slots": 5,
+        "damage": 15,
+        "hands": 2,
+        "glyph": "crystals"
+      }
+    ]
+  },
+  {
+    "id": "perception",
+    "name": "Perception",
+    "glyph": "eyeball",
+    "weapons": [
+      {
+        "name": "Arc court",
+        "slots": 3,
+        "damage": 9,
+        "hands": 2,
+        "glyph": "arrow-flights"
+      },
+      {
+        "name": "Arc long",
+        "slots": 4,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "broadhead-arrow"
+      },
+      {
+        "name": "Arbalète",
+        "slots": 2,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "crossbow",
+        "reload": true
+      },
+      {
+        "name": "Mousquet",
+        "slots": 2,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "rifle",
+        "reload": true
+      },
+      {
+        "name": "Lance",
+        "slots": 4,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "spear-head"
+      },
+      {
+        "name": "Javelot",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "spear-head"
+      },
+      {
+        "name": "Couteau de lancer",
+        "slots": 2,
+        "damage": 6,
+        "hands": 1,
+        "glyph": "knife"
+      },
+      {
+        "name": "Rapière",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "sword"
+      }
+    ]
+  },
+  {
+    "id": "talent",
+    "name": "Talent",
+    "glyph": "hand",
+    "weapons": [
+      {
+        "name": "Fouet",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "vine-whip"
+      },
+      {
+        "name": "Rapière",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "sword"
+      },
+      {
+        "name": "Pistolet",
+        "slots": 2,
+        "damage": 12,
+        "hands": 1,
+        "glyph": "crossed-pistols",
+        "reload": true
+      },
+      {
+        "name": "Arbalète de poing",
+        "slots": 2,
+        "damage": 12,
+        "hands": 1,
+        "glyph": "crossbow",
+        "reload": true
+      },
+      {
+        "name": "Boomerang",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "boomerang"
+      },
+      {
+        "name": "Chakram",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "circular-shield"
+      },
+      {
+        "name": "Instrument de musique",
+        "slots": 4,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "bell"
+      },
+      {
+        "name": "Bâton de combat",
+        "slots": 4,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "hand"
+      }
+    ]
+  },
+  {
+    "id": "vitesse",
+    "name": "Vitesse",
+    "glyph": "boot-stomp",
+    "weapons": [
+      {
+        "name": "Dague",
+        "slots": 2,
+        "damage": 6,
+        "hands": 1,
+        "glyph": "plain-dagger"
+      },
+      {
+        "name": "Épée courte",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "sword"
+      },
+      {
+        "name": "Sabre",
+        "slots": 3,
+        "damage": 9,
+        "hands": 1,
+        "glyph": "relic-blade"
+      },
+      {
+        "name": "Griffes",
+        "slots": 2,
+        "damage": 6,
+        "hands": 1,
+        "glyph": "bird-claw"
+      },
+      {
+        "name": "Armes de poing",
+        "slots": 2,
+        "damage": 6,
+        "hands": 1,
+        "glyph": "hand"
+      },
+      {
+        "name": "Doubles lames",
+        "slots": 4,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "crossed-swords"
+      },
+      {
+        "name": "Bâton de combat",
+        "slots": 4,
+        "damage": 12,
+        "hands": 2,
+        "glyph": "hand"
+      }
+    ]
+  }
+]

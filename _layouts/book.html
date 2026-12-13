@@ -1,0 +1,65 @@
+---
+layout: table_wrappers
+---
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/rpg-awesome/css/rpg-awesome.min.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-book.css' | relative_url }}?v=voyage-1">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-astral.css' | relative_url }}?v=voyage-1">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-editorial.css' | relative_url }}?v=arsenal-01">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-glossary.css' | relative_url }}?v=2">
+  <script defer src="{{ '/assets/js/evensong-book.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/js/evensong-glossary.js' | relative_url }}?v=3"></script>
+  <script defer src="{{ '/assets/js/evensong-combat-guide.js' | relative_url }}"></script>
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-typography.css' | relative_url }}?v=voyage-1">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-arsenal.css' | relative_url }}?v=2">
+  <script defer src="{{ '/assets/js/evensong-arsenal.js' | relative_url }}?v=2"></script>
+</head>
+<body class="ev-book ev-astral ev-astral-rulebook" id="top">
+  <a class="skip-to-main" href="#main-content">Aller au contenu</a>
+  <button type="button" class="ev-drawer-handle" id="ev-drawer-handle" aria-controls="ev-drawer" aria-expanded="false" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    <span>Sommaire</span>
+  </button>
+  <div class="ev-drawer-shade" aria-hidden="true"></div>
+  <aside class="ev-drawer" id="ev-drawer" aria-label="Sommaire du livre">
+    <div class="ev-drawer-top">
+      <p class="ev-drawer-brand">Evensong</p>
+      <p class="ev-drawer-label">Livre de règles</p>
+      <button class="ev-drawer-close" id="ev-drawer-close" type="button" hidden aria-label="Fermer le sommaire">×</button>
+    </div>
+    <div class="ev-book-search" hidden>
+      <label for="ev-book-query">Rechercher dans les règles</label>
+      <input id="ev-book-query" type="search" placeholder="Concentration, combat…" autocomplete="off">
+      <p id="ev-search-status" class="ev-search-status" role="status"></p>
+      <ul id="ev-search-results" class="ev-search-results"></ul>
+    </div>
+    <nav aria-label="Chapitres" class="ev-book-nav" id="ev-book-nav">
+      <ol>
+      {% include astral-index.html %}
+      </ol>
+    </nav>
+    <div class="ev-drawer-footer"><a href="{{ '/de-monde-en-monde/' | relative_url }}">De monde en monde — Préface</a></div>
+  </aside>
+  <div class="ev-book-page">
+    {% include astral-topbar.html %}
+    {% include astral-hero.html %}
+    <div class="ev-astral-shell ev-astral-layout">
+      <aside class="ev-astral-sidebar" aria-label="Sommaire permanent">
+        <p class="ev-astral-sidebar-title">Sommaire du livre</p>
+        <nav class="ev-book-nav" id="ev-astral-desktop-nav" aria-label="Chapitres du livre"><ol>{% include astral-index.html %}</ol></nav>
+        <div class="ev-astral-sidebar-foot"><a href="{{ '/simulateur/' | relative_url }}">Simulateur de création</a><a href="{{ '/de-monde-en-monde/' | relative_url }}">De monde en monde — Préface</a></div>
+      </aside>
+    <main id="main-content" class="main-content ev-book-content" tabindex="-1">
+      {{ content }}
+      <footer class="ev-book-footer"><a href="#accueil">Retour au début du livre</a> <a class="ev-legal-link" href="{{ '/mentions-legales/' | relative_url }}">Mentions légales et conditions d’utilisation</a></footer>
+    </main>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} — Evensong</title>
+<meta name="robots" content="noindex">
+{% assign destination = '/' | relative_url | append: '#' | append: page.book_anchor %}
+<link rel="canonical" href="{{ '/' | absolute_url }}">
+<meta http-equiv="refresh" content="0;url={{ destination | escape }}">
+</head>
+<body>
+<p>Ce chapitre fait désormais partie du livre de règles en une seule page.</p>
+<p><a href="{{ destination | escape }}">Lire {{ page.title | escape }}</a></p>
+</body>
+</html>

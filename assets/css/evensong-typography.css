@@ -1,0 +1,157 @@
+/* Evensong — shared reading scale. All values follow the user's default
+   browser font size. Loaded after the theme and component styles. */
+:root {
+  font-size: 100% !important; /* override Just the Docs fs-4 at small widths */
+  --ev-type-small: .875rem;   /* 14px at browser default */
+  --ev-type-detail: 1rem;     /* 16px */
+  --ev-type-body: 1.125rem;   /* 18px */
+  --ev-type-subsection: 1.375rem; /* 22px */
+  --ev-type-section: 1.625rem;    /* 26px */
+  --ev-type-chapter: 2rem;        /* 32px */
+  --ev-type-page: 2.5rem;         /* 40px */
+  --ev-leading-body: 1.65;
+  --ev-leading-detail: 1.6;
+  --ev-leading-heading: 1.25;
+}
+.ev-astral {font-size:var(--ev-type-detail);line-height:var(--ev-leading-detail)}
+.ev-astral .ev-book-content {font-size:var(--ev-type-body);line-height:var(--ev-leading-body)}
+.ev-astral .ev-book-content :is(p,ul,ol,blockquote){max-inline-size:72ch}
+.ev-astral .ev-book-content h1 {font-size:var(--ev-type-page)!important;line-height:var(--ev-leading-heading)}
+.ev-astral .ev-book-content h2 {font-size:var(--ev-type-chapter)!important;line-height:var(--ev-leading-heading)}
+.ev-astral .ev-book-content h3 {font-size:var(--ev-type-section)!important;line-height:var(--ev-leading-heading)}
+.ev-astral .ev-book-content h4 {font-size:var(--ev-type-subsection)!important;line-height:var(--ev-leading-heading)}
+/* Match the ID-specific chapter selectors in book and astral CSS. */
+.ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes,#voyage){
+  font-size:var(--ev-type-chapter)!important;line-height:var(--ev-leading-heading)
+}
+.ev-astral .ev-book-content h3:is(#attaques-et-defenses,#destin-et-fin-de-destinee,#conditions-et-elements){
+  font-size:var(--ev-type-section)!important;line-height:var(--ev-leading-heading)
+}
+/* Headings and meaningful numeric values. Icon sizes remain independent. */
+.ev-astral .ev-editorial-card-title,
+.ev-astral .ev-condition-list .ev-condition-card-title strong,
+.ev-astral .ev-weapon-heading strong,
+.ev-astral .ev-complexity-label,
+.ev-astral .ev-result-figure figcaption,
+.ev-astral .ev-combat-damage-row strong,
+.ev-astral .ev-glossary-popup-title {
+  font-size:var(--ev-type-subsection);line-height:var(--ev-leading-heading)
+}
+.ev-astral .ev-book-content .ev-glossary-entry h3 {font-size:var(--ev-type-subsection)!important;line-height:var(--ev-leading-heading)}
+.ev-astral .ev-metric {font-size:var(--ev-type-section);line-height:var(--ev-leading-heading)}
+.ev-astral .ev-weapon-damage strong,
+.ev-astral .ev-combat-calculator output,
+.ev-astral .ev-creation-resources strong,
+.ev-astral .ev-creation-budget strong {font-size:var(--ev-type-chapter);line-height:var(--ev-leading-heading)}
+.ev-astral .ev-editorial-card p,
+.ev-astral .ev-condition-card p,
+.ev-astral .ev-glossary-entry p,
+.ev-astral .ev-glossary-popup,
+.ev-astral .ev-resolution-description,
+.ev-astral .ev-slot-key,
+.ev-astral .ev-combat-tabs button,
+.ev-astral .ev-combat-fields label,
+.ev-astral .ev-creation-budget p,
+.ev-astral .ev-creation-note,
+.ev-astral .ev-creation-resources span,
+.ev-astral .ev-weapon-stat,
+.ev-astral .ev-weapon-damage,
+.ev-astral .ev-weapon-properties,
+.ev-astral .ev-chapter-index,
+.ev-astral .ev-creation-back,
+.ev-astral .ev-glossary-popup a,
+.ev-astral .ev-glossary-rule {
+  font-size:var(--ev-type-detail);line-height:var(--ev-leading-detail)
+}
+.ev-astral .ev-book-content table {font-size:var(--ev-type-detail);line-height:var(--ev-leading-detail)}
+.ev-astral .ev-book-content .ev-combat-procedure>li {line-height:var(--ev-leading-body)}
+.ev-astral .ev-book-content figcaption,
+.ev-astral .ev-slot-figure figcaption,
+.ev-astral .ev-combat-diagram figcaption,
+.ev-astral .ev-resolution-scale .ev-resolution-note,
+.ev-astral .ev-editorial-kicker,
+.ev-astral .ev-weapon-heading small,
+.ev-astral .ev-book-content .ev-combat-procedure>li::before,
+.ev-astral .ev-condition-filter label,
+.ev-astral .ev-condition-filter span,
+.ev-astral .ev-glossary-search label,
+.ev-astral .ev-glossary-search span,
+.ev-astral .ev-creation-caption,
+.ev-astral .ev-creation-refund,
+.ev-astral .ev-book-footer,
+.ev-astral .ev-mechanical-row small {
+  font-size:var(--ev-type-small);line-height:var(--ev-leading-detail)
+}
+/* Result headings are not ordinary figure captions. */
+.ev-astral .ev-book-content .ev-result-figure figcaption {
+  font-size:var(--ev-type-subsection);line-height:var(--ev-leading-heading)
+}
+.ev-astral .ev-topnav a,
+.ev-astral .ev-astral-topnav a,
+.ev-astral .ev-astral-eyebrow,
+.ev-astral .ev-astral-edition,
+.ev-astral .ev-astral-sidebar-title,
+.ev-astral .ev-astral-index-number,
+.ev-astral .ev-astral-quicknav small,
+.ev-astral .ev-drawer-label,
+.ev-astral .ev-book-search label,
+.ev-astral .ev-search-status,
+.ev-astral .ev-drawer-handle span {
+  font-size:var(--ev-type-small);line-height:1.4
+}
+.ev-astral .ev-book-content :is(h2,h3):is(#principes-du-jeu,#creer-un-personnage,#ressources-et-repos,#combat,#equipement-et-aptitudes,#voyage)::before{
+  font-size:var(--ev-type-small);line-height:1.4
+}
+.ev-astral .ev-book-nav a,
+.ev-astral .ev-nav-level-3 a,
+.ev-astral .ev-astral-sidebar-foot,
+.ev-astral .ev-drawer-footer,
+.ev-astral .ev-astral-quicknav strong,
+.ev-astral .ev-book-search input,
+.ev-astral .ev-search-results a,
+.ev-astral .ev-condition-filter input,
+.ev-astral .ev-glossary-search input,
+.ev-astral .ev-combat-fields input,
+.ev-astral .ev-combat-fields select {
+  font-size:var(--ev-type-detail);line-height:var(--ev-leading-detail)
+}
+.ev-astral .ev-book-nav a {line-height:1.4}
+.ev-astral .ev-astral-brand {font-size:var(--ev-type-subsection)}
+.ev-astral .ev-drawer-brand {font-size:var(--ev-type-chapter)}
+.ev-astral .ev-astral-hero .evensong-cover-motto {font-size:var(--ev-type-chapter);line-height:var(--ev-leading-heading)}
+.ev-astral .ev-glossary-term {font-size:inherit;line-height:inherit}
+/* Let increased text sizes reflow instead of shrinking the type. */
+.ev-astral .ev-astral-top-inner {flex-wrap:wrap}
+.ev-astral .ev-astral-topnav {min-width:0}
+.ev-astral .ev-astral-topnav a {overflow-wrap:anywhere}
+.ev-astral .ev-astral-quicknav a > span:last-child {min-width:0;overflow-wrap:break-word}
+.ev-astral .ev-glossary-popup,
+.ev-astral .ev-weapon-card,
+.ev-astral .ev-editorial-card,
+.ev-astral .ev-condition-card {overflow-wrap:break-word}
+.ev-astral .ev-combat-fields label {min-width:0}
+.ev-astral .ev-weapon-card .ev-slot-sequence,
+.ev-astral .ev-mechanical-row .ev-slot-sequence {flex-wrap:wrap}
+@media (max-width:620px){
+  .ev-astral .ev-book-content h1 {font-size:var(--ev-type-chapter)!important}
+  .ev-astral .ev-astral-hero .evensong-cover-motto {font-size:var(--ev-type-section)}
+  .ev-astral .ev-astral-top-inner {gap:.35rem;padding-block:.5rem}
+  .ev-astral .ev-astral-topnav {gap:.3rem .85rem}
+  .ev-astral .ev-astral-topnav a {padding:.25rem 0}
+  .ev-astral .ev-editorial-grid {grid-template-columns:minmax(0,1fr)}
+  .ev-astral .ev-combat-fields {grid-template-columns:minmax(0,1fr)}
+  .ev-astral .ev-glossary-search {grid-template-columns:minmax(0,1fr)}
+  .ev-astral .ev-combat-tabs {flex-wrap:wrap}
+  .ev-astral .ev-combat-tabs button {flex:1 1 8rem}
+}
+@media(max-width:400px){
+  .ev-astral .ev-astral-quicknav {grid-template-columns:minmax(0,1fr)}
+  .ev-astral .ev-combat-damage-list {grid-template-columns:minmax(0,1fr)}
+  .ev-astral .ev-combat-damage-row {flex-direction:row;flex-wrap:wrap;justify-content:space-between;padding:.65rem}
+  .ev-astral .ev-combat-damage-row .ev-rule-slot {width:1.5rem;height:1.5rem}
+  .ev-astral .ev-creation-controls {flex-wrap:wrap}
+  .ev-astral .ev-creation-controls input[type=range] {min-width:0;flex:1 1 4rem}
+}
+@media print{
+  .ev-astral .ev-book-content {font-size:var(--ev-type-body)}
+}

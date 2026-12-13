@@ -1,0 +1,120 @@
+[
+  {
+    "id": "protections",
+    "name": "Protections",
+    "glyph": "shield",
+    "items": [
+      {
+        "name": "Casque en fer",
+        "glyph": "helmet",
+        "cost": 1,
+        "effect": "+1 PA"
+      },
+      {
+        "name": "Gambison",
+        "glyph": "vest",
+        "cost": 2,
+        "effect": "+1 PA, +1 PR"
+      },
+      {
+        "name": "Armure de cuir",
+        "glyph": "vest",
+        "cost": 2,
+        "effect": "+2 PA"
+      },
+      {
+        "name": "Robe enchantée",
+        "glyph": "fire-shield",
+        "cost": 2,
+        "effect": "+2 PR"
+      },
+      {
+        "name": "Rondache",
+        "glyph": "round-shield",
+        "cost": 1,
+        "effect": "+1 PA"
+      },
+      {
+        "name": "Gants du duelliste",
+        "glyph": "hand",
+        "cost": 1,
+        "effect": "+2 points de pourcentage de chance de critique"
+      },
+      {
+        "name": "Bottes légères",
+        "glyph": "boot-stomp",
+        "cost": 1,
+        "effect": "+2 points de pourcentage d'esquive"
+      }
+    ]
+  },
+  {
+    "id": "bijoux",
+    "name": "Bijoux",
+    "glyph": "gem",
+    "items": [
+      {
+        "name": "Anneau d'attribut",
+        "glyph": "gem",
+        "cost": 2,
+        "effect": "+2 à un attribut au choix, hors Chance"
+      },
+      {
+        "name": "Amulette de vigueur",
+        "glyph": "gem-pendant",
+        "cost": 1,
+        "effect": "+3 PV maximums"
+      }
+    ]
+  },
+  {
+    "id": "consommables",
+    "name": "Consommables",
+    "glyph": "potion",
+    "items": [
+      {
+        "name": "Potion de soin",
+        "glyph": "heart-bottle",
+        "cost": 1,
+        "effect": "Restaure 10 PV"
+      },
+      {
+        "name": "Potion de concentration",
+        "glyph": "bubbling-potion",
+        "cost": 1,
+        "effect": "Restaure 2 PC"
+      },
+      {
+        "name": "Potion de purification",
+        "glyph": "potion",
+        "cost": 1,
+        "effect": "Dissipe les conditions négatives"
+      }
+    ]
+  },
+  {
+    "id": "materiel",
+    "name": "Matériel d'aventure",
+    "glyph": "grappling-hook",
+    "items": [
+      {
+        "name": "Longue-vue",
+        "glyph": "telescope",
+        "cost": 1,
+        "effect": "−1 slot pour observer à distance"
+      },
+      {
+        "name": "Nécessaire de serrurier",
+        "glyph": "key",
+        "cost": 1,
+        "effect": "Permet de crocheter des serrures"
+      },
+      {
+        "name": "Corde et grappin",
+        "glyph": "grappling-hook",
+        "cost": 1,
+        "effect": "Facilite le franchissement d'obstacles"
+      }
+    ]
+  }
+]

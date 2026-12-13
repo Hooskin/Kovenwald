@@ -1,0 +1,22 @@
+/* In-text glossary: restrained old-gold ink; glyphs only in definitions. */
+.ev-astral .ev-book-content a.ev-glossary-term,.ev-astral a.ev-glossary-term{display:inline;background:none;border:0;padding:0;margin:0;color:var(--ev-astral-gold-ink,#765c2c);font:inherit;font-weight:600;letter-spacing:inherit;text-decoration:none;cursor:help;white-space:normal;overflow-wrap:normal}
+.ev-astral .ev-book-content a.ev-glossary-term:hover,.ev-astral .ev-book-content a.ev-glossary-term[aria-expanded="true"]{color:#59451f;text-decoration:underline;text-underline-offset:.18em}
+.ev-astral .ev-glossary-term:focus-visible,.ev-astral .ev-glossary-popup :focus-visible{outline:2px solid #a78c57;outline-offset:3px}
+.ev-astral .ev-glossary-popup{position:fixed;z-index:60;width:min(23rem,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;background:#fff;color:var(--ev-text);border:1px solid #88a4b4;border-top:3px solid #a78c57;box-shadow:0 6px 24px #172b3b33;padding:.85rem 1rem;font-family:var(--ev-font-body,system-ui,sans-serif);font-size:.95rem;line-height:1.45}
+.ev-astral .ev-glossary-popup-head{display:flex;align-items:center;gap:.55rem;color:var(--ev-astral-heading)}
+.ev-astral .ev-glossary-popup-head>.ra{color:#315b72;font-size:1.25rem}
+.ev-astral .ev-glossary-popup-title{flex:1;min-width:0;font:700 1.4rem/1.2 var(--ev-font-heading,Georgia,serif)}
+.ev-astral .ev-glossary-popup-close{flex:none;background:none;border:0;padding:.15rem .35rem;font:inherit;font-size:1.4rem;line-height:1;color:#4c6575;cursor:pointer}
+.ev-astral .ev-glossary-popup p{margin:.65rem 0}
+.ev-astral .ev-glossary-popup a,.ev-astral .ev-glossary-rule{font-size:.85rem;color:#245b79;text-underline-offset:.18em}
+.ev-astral .ev-glossary-search{margin:1rem 0;display:grid;grid-template-columns:1fr auto;gap:.3rem .6rem;align-items:center}
+.ev-astral .ev-glossary-search label{grid-column:1/-1;font-size:.85rem;color:var(--ev-text-secondary)}
+.ev-astral .ev-glossary-search input{min-width:0;border:1px solid var(--ev-border);background:#fff;font:inherit;padding:.55rem .65rem;color:var(--ev-text)}
+.ev-astral .ev-glossary-search span{font-size:.82rem;color:var(--ev-text-secondary)}
+.ev-astral .ev-glossary-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:1.2rem 0}
+.ev-astral .ev-glossary-index .ev-glossary-entry{min-width:0;background:#fff;border:1px solid #c0cbd0;border-left:3px solid #a78c57;padding:.85rem;break-inside:avoid}
+.ev-astral .ev-book-content .ev-glossary-entry h3{display:flex;align-items:center;gap:.4rem;margin:0 0 .45rem;padding:0;border:0;font:700 1.35rem/1.2 var(--ev-font-heading,Georgia,serif);color:var(--ev-astral-heading)}
+.ev-astral .ev-glossary-entry h3 .ev-rule-icon{flex:none}
+.ev-astral .ev-glossary-entry p{margin:.3rem 0 .55rem;font-size:.93rem;line-height:1.45}
+@media(max-width:620px){.ev-astral .ev-glossary-index{grid-template-columns:minmax(0,1fr)}.ev-astral .ev-glossary-popup{font-size:.94rem}}
+@media print{.ev-astral .ev-glossary-popup,.ev-astral .ev-glossary-search{display:none!important}.ev-astral .ev-glossary-entry[hidden]{display:block!important}.ev-astral .ev-book-content a.ev-glossary-term{color:inherit}}

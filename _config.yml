@@ -1,0 +1,26 @@
+title: Evensong
+description: De monde en monde, un même refrain.
+theme: just-the-docs
+
+url: https://hooskin.github.io
+baseurl: /Evensong
+
+lang: fr
+
+color_scheme: evensong
+
+search_enabled: true
+
+search:
+  heading_level: 4
+
+heading_anchors: true
+
+nav_enabled: true
+
+back_to_top: true
+back_to_top_text: "Retour en haut"
+
+# Contributor instructions are not part of the player-facing rulebook.
+exclude:
+  - AGENTS.md
