@@ -2,6 +2,8 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import json
+import hashlib
+import re
 root = Path("_site")
 nav = json.loads(Path("_data/codex_nav.json").read_text())
 class Page(HTMLParser):
@@ -32,6 +34,18 @@ for p in root.rglob('*.html'):
     if p.name != 'index.html': continue
     page = parse(p)
     assert page.h1 == 1, (p, page.h1)
+    html = p.read_text(encoding="utf-8")
+    assert 'name="kovenwald-layout" content="wiki-2"' in html, p
+    assert 'class="brand" href="/Kovenwald/"' in html, p
+    assert 'class="tree-link" href="/Kovenwald/"' in html, p
+    index = re.search(r'<script type="application/json" id="search-index">\s*(.*?)\s*</script>', html, re.S)
+    assert index, p
+    entries = json.loads(index.group(1))
+    assert any(e['title'] == 'Luminelle' and e['url'] == '/Kovenwald/personnages/luminelle/' for e in entries), p
+    assert all(e['url'].startswith('/Kovenwald/') for e in entries), p
+    assert not any('evensong' in e['url'].lower() for e in entries), p
+    assert 'Encyclopédie' in html and 'Carnet de campagne' in html, p
+    assert 'evensong-' not in html, p
     for icon in page.icons: assert '.' + icon + ':before' in css, icon
     for link in page.links:
         u = urlsplit(link)
@@ -49,7 +63,14 @@ for slug in ['troupe','trois-nuages','chasseurs-de-sorcieres']:
     assert (root / 'factions' / slug / 'index.html').is_file(), slug
 for path in ['AGENTS.md','DESIGN.md','simulateur/index.html','de-monde-en-monde/index.html','docs/combat/index.html']:
     assert not (root/path).exists(), path
-assert '<filter' not in (root/'assets/images/kovenwald-logo.svg').read_text()
+logo = (root/'assets/images/kovenwald-logo.svg').read_bytes()
+assert b'<filter' not in logo
+assert hashlib.sha1(b'blob '+str(len(logo)).encode()+b'\0'+logo).hexdigest() == 'a74e1c4401281a9e5c275bccf08af5b1de0f5f0f'
+home = (root/'index.html').read_text(encoding='utf-8')
+assert 'id="welcome">Bienvenue à Kovenwald' in home
+assert 'kovenwald-logo.svg?v=2' in home
+assert not list(root.rglob('evensong-*'))
+assert not (root/'docs').exists()
 relations = json.loads(Path('_data/relations.json').read_text())
 allowed = {'Inconnu','Connaissance','Familiarité','Confiance','Confidence','Attachement','Lien profond'}
 for row in relations['entries']:

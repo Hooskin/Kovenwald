@@ -1,32 +1,28 @@
 <!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% seo %}
-  {% include head_custom.html %}
-  <link rel="stylesheet" href="{{ '/assets/rpg-awesome/css/rpg-awesome.min.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/kovenwald-codex.css' | relative_url }}?v=1">
-  <script defer src="{{ '/assets/js/kovenwald-codex.js' | relative_url }}?v=1"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta name="description" content="{{ page.summary | default: site.description | escape }}">
+<meta name="kovenwald-layout" content="wiki-2">
+{% include head_custom.html %}
+<link rel="stylesheet" href="{{ '/assets/rpg-awesome/css/rpg-awesome.min.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/kovenwald-codex.css' | relative_url }}?v=2">
+<script defer src="{{ '/assets/js/kovenwald-codex.js' | relative_url }}?v=2"></script>
 </head>
 <body>
-  <a class="skip" href="#main-content">Aller au contenu</a>
-  <header class="masthead">
-    <div class="shell masthead-inner">
-      <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/kovenwald-emblem.svg' | relative_url }}" width="36" height="36" alt="">Kovenwald</a>
-      <span class="subtitle">Bible du monde · Carnet de campagne</span>
-    </div>
-    <nav class="shell nav" aria-label="Navigation principale">
-      {% for item in site.data.codex_nav %}
-      <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% elsif page.section == item.id %} aria-current="true"{% endif %}><i class="ra ra-{{ item.icon }}" aria-hidden="true"></i>{{ item.title | escape }}</a>
-      {% endfor %}
-    </nav>
-  </header>
-  <main class="shell content" id="main-content" tabindex="-1">
-    {% unless page.section == 'accueil' %}<p class="eyebrow">Kovenwald · {% if page.section %}{% assign current = site.data.codex_nav | where: 'id', page.section | first %}{{ current.title | escape }}{% else %}Informations{% endif %}</p>
-    <h1>{{ page.title | escape }}</h1>{% endunless %}
-    {{ content }}
-  </main>
-  <footer class="shell footer"><a href="{{ '/' | relative_url }}">Accueil</a> · <a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales et confidentialité</a></footer>
-</body>
-</html>
+<a class="skip" href="#main-content">Aller au contenu</a>
+<header class="masthead"><div class="topbar"><a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/images/kovenwald-emblem.svg' | relative_url }}" width="36" height="36" alt="">KOVENWALD</a><button class="menu-toggle" type="button" aria-controls="sidebar" aria-expanded="true" hidden>Menu</button></div></header>
+<div class="wiki">
+<aside id="sidebar" class="sidebar">{% include codex-navigation.html %}</aside>
+<div class="reader"><main class="content" id="main-content" tabindex="-1">
+{% unless page.section == 'accueil' %}
+{% assign current = site.data.codex_nav | where: 'id',page.section | first %}
+<nav class="crumbs" aria-label="Fil d’Ariane"><a href="{{ '/' | relative_url }}">Accueil</a>{% if current and current.group != '' %} / {{ current.group | escape }}{% endif %}{% if page.back %} / <a href="{{ page.back | relative_url }}">{{ current.title | escape }}</a>{% endif %}</nav>
+<h1>{{ page.title | escape }}</h1>
+{% endunless %}
+{{ content }}
+</main><footer class="footer"><a href="{{ '/' | relative_url }}">Accueil</a> · <a href="{{ '/mentions-legales/' | relative_url }}">Mentions légales et confidentialité</a></footer></div>
+</div></body></html>

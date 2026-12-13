@@ -1,0 +1,22 @@
+<div class="global-search" data-global-search hidden>
+<label for="global-search">Rechercher dans Kovenwald</label>
+<input id="global-search" type="search" placeholder="Nom, lieu, objet…" autocomplete="off" aria-controls="search-results">
+<p id="search-status" role="status"></p><ul id="search-results" class="search-results"></ul></div>
+<nav aria-label="Navigation principale" class="tree">
+{% assign home = site.data.codex_nav | where: 'id','accueil' | first %}{% include codex-nav-link.html item=home %}
+{% assign groups = 'Encyclopédie|Carnet de campagne' | split: '|' %}
+{% for group in groups %}<details open class="tree-group"><summary>{{ group }}</summary><ul class="tree-list">
+{% assign items = site.data.codex_nav | where: 'group',group %}
+{% for item in items %}<li>{% include codex-nav-link.html item=item %}
+{% if item.collection %}{% assign docs = site[item.collection] | sort: 'order' %}{% if docs.size > 0 %}
+<details class="tree-entries"{% if page.section == item.id %} open{% endif %}><summary>Fiches ({{ docs.size }})</summary><ul>{% for doc in docs %}<li><a href="{{ doc.url | relative_url }}"{% if page.url == doc.url %} aria-current="page"{% endif %}>{{ doc.title | escape }}</a></li>{% endfor %}</ul></details>
+{% endif %}{% endif %}</li>{% endfor %}</ul></details>{% endfor %}
+{% assign rules = site.data.codex_nav | where: 'id','regles' | first %}{% include codex-nav-link.html item=rules %}
+</nav>
+<script type="application/json" id="search-index">[
+{% for item in site.data.codex_nav %}{"title":{{ item.title | jsonify }},"url":{{ item.url | relative_url | jsonify }},"text":{{ item.group | jsonify }}},{% endfor %}
+{% assign kinds = 'personnages,lieux,factions,objets' | split: ',' %}
+{% for kind in kinds %}{% assign docs = site[kind] %}{% for doc in docs %}{"title":{{ doc.title | jsonify }},"url":{{ doc.url | relative_url | jsonify }},"text":{{ doc.summary | append: ' ' | append: doc.content | strip_html | jsonify }},"tags":{{ doc.tags | jsonify }},"group":{{ kind | capitalize | jsonify }}},{% endfor %}{% endfor %}
+{% for project in site.data.projets %}{"title":{{ project.name | append: ' — ' | append: project.subject | jsonify }},"url":{{ '/projets/' | relative_url | jsonify }},"text":{{ project.summary | jsonify }},"group":"Projets"},{% endfor %}
+{"title":"Mentions légales","url":{{ '/mentions-legales/' | relative_url | jsonify }},"text":"Confidentialité et conditions d’utilisation"}
+]</script>

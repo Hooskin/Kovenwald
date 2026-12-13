@@ -19,11 +19,13 @@
 - Ne publier que les informations communicables et validées ; en cas de doute rester vague ou omettre l'information. Les niveaux de relation publiés ne sont pas les scores secrets ; ne pas inventer de niveau pour un PNJ sans suivi. Les projets incertains restent à confirmer, et le butin préparé n'est pas le butin acquis.
 - Répondre en français, objectivement, sans flatterie. Une demande de réflexion n'autorise pas une modification ; après validation, implémenter sans redemander les mêmes informations. Ne pas extrapoler.
 
+- Si l’auteur crée un fichier Markdown de suivi des mises à jour du site dans le vault, le consulter comme source de demandes et de données communicables, vérifier les notes canoniques en cas de contradiction et ne jamais synchroniser automatiquement le vault ni publier son contenu brut. Ne pas supposer que ce fichier existe avant de l’avoir trouvé.
+
 ## Architecture et graphisme
 
-- Jekyll 4.4.1 / Just the Docs 0.12.0. Layout codex, collections personnages/lieux/factions/objets, données JSON pour navigation, relations, projets et butin. Chaque fiche courte possède un identifiant stable, une phrase, des étiquettes et un glyphe RPG Awesome local vérifié.
-- Conserver le logo fourni sans modification, les couleurs anthracite/carmin/ocre/argent, les polices locales et les états de focus visibles. Voir DESIGN.md. Ne pas ajouter de suivi publicitaire, de stockage persistant ni de dépendance externe sans autorisation.
-- Les sources du manuel Evensong héritées restent dans Git, mais ne sont pas les pages ni les règles de Kovenwald. Ne pas les réintroduire dans la navigation ou la publication. La rubrique Règles reste en attente de contenu validé.
+- Jekyll 4.4.1, layout documentaire autonome (gem Just the Docs conservée mais thème désactivé). Layout codex, collections personnages/lieux/factions/objets, données JSON pour navigation, relations, projets et butin. Chaque fiche courte possède un identifiant stable, une phrase, des étiquettes et un glyphe RPG Awesome local vérifié.
+- Conserver l’en-tête anthracite avec l’emblème et le mot KOVENWALD validés par l’auteur, le SVG complet sans ombre uniquement sur l’accueil, les couleurs anthracite/carmin/ocre/argent, les polices locales et les états de focus visibles. Navigation documentaire façon Cairn 2e, arborescence latérale, recherche globale, répertoires compacts et liens entre fiches. Voir DESIGN.md. Ne pas ajouter de suivi publicitaire, de stockage persistant ni de dépendance externe sans autorisation.
+- Les sources du manuel Evensong ont été retirées de la branche active ; elles restent récupérables dans l’historique Git. Ne pas les réintroduire dans la navigation ou la publication. La rubrique Règles reste en attente de contenu validé.
 
 ## Modifications et vérifications
 

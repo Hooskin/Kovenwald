@@ -3,66 +3,81 @@
     "title": "Accueil",
     "url": "/",
     "id": "accueil",
-    "icon": "book"
+    "icon": "book",
+    "group": ""
   },
   {
     "title": "Le monde",
     "url": "/monde/",
     "id": "monde",
-    "icon": "compass"
+    "icon": "compass",
+    "group": "Encyclopédie"
   },
   {
     "title": "Personnages",
     "url": "/personnages/",
     "id": "personnages",
-    "icon": "player"
+    "icon": "player",
+    "group": "Encyclopédie",
+    "collection": "personnages"
   },
   {
     "title": "Lieux",
     "url": "/lieux/",
     "id": "lieux",
-    "icon": "castle-flag"
+    "icon": "castle-flag",
+    "group": "Encyclopédie",
+    "collection": "lieux"
   },
   {
     "title": "Factions",
     "url": "/factions/",
     "id": "factions",
-    "icon": "tower"
+    "icon": "tower",
+    "group": "Encyclopédie",
+    "collection": "factions"
   },
   {
     "title": "Objets et indices",
     "url": "/objets/",
     "id": "objets",
-    "icon": "gem"
+    "icon": "gem",
+    "group": "Encyclopédie",
+    "collection": "objets"
   },
   {
     "title": "Relations",
     "url": "/relations/",
     "id": "relations",
-    "icon": "two-hearts"
+    "icon": "two-hearts",
+    "group": "Carnet de campagne"
   },
   {
     "title": "Projets",
     "url": "/projets/",
     "id": "projets",
-    "icon": "hourglass"
+    "icon": "hourglass",
+    "group": "Carnet de campagne"
   },
   {
     "title": "Butin",
     "url": "/butin/",
     "id": "butin",
-    "icon": "key"
+    "icon": "key",
+    "group": "Carnet de campagne"
   },
   {
     "title": "Downtime et événements",
     "url": "/downtime/",
     "id": "downtime",
-    "icon": "scroll-unfurled"
+    "icon": "scroll-unfurled",
+    "group": "Carnet de campagne"
   },
   {
     "title": "Règles",
     "url": "/regles/",
     "id": "regles",
-    "icon": "book"
+    "icon": "book",
+    "group": ""
   }
 ]

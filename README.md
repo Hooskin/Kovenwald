@@ -1,6 +1,6 @@
 # Kovenwald
 
-Bible du monde et carnet de campagne de Kovenwald, destiné aux joueurs. Les pages sont alimentées uniquement par les informations communicables validées ; le vault du MJ reste privé. Le modèle technique est issu d’Evensong, dont les anciennes pages ne sont plus publiées.
+Bible du monde et carnet de campagne de Kovenwald, destiné aux joueurs. Les pages sont alimentées uniquement par les informations communicables validées ; le vault du MJ reste privé. Le modèle technique est issu d’Evensong, dont les anciennes sources ont été retirées de la branche active.
 
 - [Bible du monde](https://hooskin.github.io/Kovenwald/)
 - [Mentions légales, conditions d’utilisation et confidentialité](https://hooskin.github.io/Kovenwald/mentions-legales/)
@@ -13,7 +13,7 @@ Le fichier [LICENSE](LICENSE) conserve la notice MIT du modèle Just the Docs d'
 
 ## Site
 
-Le site utilise Jekyll, le thème [Just the Docs](https://just-the-docs.github.io/just-the-docs/) et GitHub Pages. Les notices de licence des dépendances sont conservées dans le dépôt.
+Le site utilise Jekyll, un layout documentaire autonome et GitHub Pages. Les notices de licence des dépendances sont conservées dans le dépôt.
 
 ```sh
 bundle install
