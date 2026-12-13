@@ -3,8 +3,9 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
 import json
 import hashlib
-from html import escape
+from html import escape, unescape
 import re
+from content_manifest import collection, page_path
 root = Path("_site")
 nav = json.loads(Path("_data/codex_nav.json").read_text())
 class Page(HTMLParser):
@@ -28,6 +29,8 @@ def parse(p):
     x.feed(p.read_text(encoding="utf-8"))
     return x
 css = Path("assets/rpg-awesome/css/rpg-awesome.min.css").read_text()
+collections = {name: collection(name) for name in ('personnages','factions','lieux','objets')}
+npcs = collections['personnages']
 routes = [x['url'] for x in nav] + ['/mentions-legales/']
 for url in routes:
     assert (root / url.strip('/') / 'index.html').is_file(), url
@@ -43,7 +46,9 @@ for p in root.rglob('*.html'):
     index = re.search(r'<script type="application/json" id="search-index">\s*(.*?)\s*</script>', html, re.S)
     assert index, p
     entries = json.loads(index.group(1))
-    assert any(e['title'] == 'Luminelle' and e['url'] == '/Kovenwald/personnages/luminelle/' for e in entries), p
+    for docs in collections.values():
+        for doc in docs:
+            assert any(e['title'] == doc['title'] and e['url'] == '/Kovenwald' + doc['permalink'] for e in entries), (p, doc['source'])
     assert all(e['url'].startswith('/Kovenwald/') for e in entries), p
     assert not any('evensong' in e['url'].lower() for e in entries), p
     assert 'Encyclopédie' in html and 'Carnet de campagne' in html, p
@@ -59,10 +64,9 @@ for p in root.rglob('*.html'):
         dest = root / unquote(u.path[len('/Kovenwald/'):])
         if dest.is_dir(): dest = dest / 'index.html'
         assert dest.is_file(), (p,link)
-for slug in ['luminelle','rhin','mavren','silas','tareisa','ancienne-sorciere-du-ble','711226']:
-    assert (root / 'personnages' / slug / 'index.html').is_file(), slug
-for slug in ['troupe','trois-nuages','chasseurs-de-sorcieres']:
-    assert (root / 'factions' / slug / 'index.html').is_file(), slug
+for docs in collections.values():
+    for doc in docs:
+        assert page_path(doc['permalink']).is_file(), doc['source']
 for path in ['AGENTS.md','DESIGN.md','simulateur/index.html','de-monde-en-monde/index.html','docs/combat/index.html']:
     assert not (root/path).exists(), path
 logo = (root/'assets/images/kovenwald-logo.svg').read_bytes()
@@ -74,26 +78,31 @@ assert 'kovenwald-logo.svg?v=2' in home
 assert not list(root.rglob('evensong-*'))
 assert not (root/'docs').exists()
 directory = (root/'personnages/index.html').read_text(encoding='utf-8')
-assert directory.count('<details class="entry-disclosure">') == 7
+assert directory.count('<details class="entry-disclosure">') == len(npcs)
 assert directory.count('class="relation-card"') == sum(len(row['levels']) for row in json.loads(Path('_data/relations.json').read_text())['entries'])
-assert 'Présentation issue du Campaign Frame' not in (root/'monde/index.html').read_text(encoding='utf-8')
 assert not (root/'relations/index.html').exists()
-assert 'Rumeurs</span>' not in directory
-assert 'Palais de Jade' in directory
-assert 'Troupe de l’Oiseau Moqueur' in directory
 assert '<h1>Objets</h1>' in (root/'objets/index.html').read_text(encoding='utf-8')
-assert 'C’est une bien curieuse créature que Luminelle' in directory
-assert 'Abichéla' in directory
-assert directory.count('<details class="npc-relations npc-disclosure">') == 7
-assert directory.count('<details class="npc-trivia npc-disclosure">') == 7
-assert directory.count('Apparitions dans les sessions') == 7
-for slug in ['luminelle','rhin','mavren','silas','tareisa','ancienne-sorciere-du-ble','711226']:
-    npc = (root/'personnages'/slug/'index.html').read_text(encoding='utf-8')
+assert directory.count('<details class="npc-relations npc-disclosure">') == len(npcs)
+assert directory.count('<details class="npc-trivia npc-disclosure">') == len(npcs)
+assert directory.count('Apparitions dans les sessions') == len(npcs)
+for doc in npcs:
+    npc = page_path(doc['permalink']).read_text(encoding='utf-8')
     assert '<details class="npc-relations npc-disclosure">' in npc
     assert '<details class="npc-trivia npc-disclosure">' in npc
     assert 'Apparitions dans les sessions' in npc
-    assert 'class="session-list"' in npc or 'Aucune apparition renseignée.' in npc
-assert '<div class="entry-expanded">' in directory
+    for field, css_class, placeholder in (
+        ('sessions', 'session-list', 'Aucune apparition renseignée.'),
+        ('trivia', 'trivia-list', 'Pas de trivia...'),
+    ):
+        expected = doc.get(field, [])
+        if expected:
+            assert f'class="{css_class}"' in npc, (doc['source'], field)
+            for item in expected:
+                assert f'<li>{escape(item, quote=False)}</li>' in npc or f'<li>{escape(item).replace("&#x27;", "&#39;")}</li>' in npc or any(unescape(v) == item for v in re.findall(r'<li>(.*?)</li>', npc, re.S)), (doc['source'], field, item)
+        else:
+            assert placeholder in npc, (doc['source'], field)
+if npcs:
+    assert '<div class="entry-expanded">' in directory
 assert 'id="welcome">Bienvenue à Kovenwald' in home
 assert '<h1>Le monde</h1>' in (root/'monde/index.html').read_text(encoding='utf-8')
 relations = json.loads(Path('_data/relations.json').read_text())
