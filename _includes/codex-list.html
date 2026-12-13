@@ -1,0 +1,20 @@
+{% assign entries = include.entries | sort: 'order' %}
+{% if entries.size > 0 %}
+<div class="filters" data-filters hidden>
+  <label>Rechercher <input data-search type="search" placeholder="Nom, description…"></label>
+  <label>Étiquette <select data-tag><option value="">Toutes</option></select></label>
+  <p data-result role="status"></p>
+</div>
+<div class="cards" data-cards>
+{% for entry in entries %}
+  <article class="entry-card" data-card>
+    <i class="ra ra-{{ entry.icon }}" aria-hidden="true"></i>
+    <h2><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h2>
+    <p>{{ entry.summary | escape }}</p>
+    <div class="tags">{% for tag in entry.tags %}<span class="tag" data-label="{{ tag | escape }}">{{ tag | escape }}</span>{% endfor %}</div>
+  </article>
+{% endfor %}
+</div>
+{% else %}
+<p class="notice">{{ include.empty | escape }}</p>
+{% endif %}

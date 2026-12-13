@@ -1,0 +1,48 @@
+{
+  "players": [
+    "Edith",
+    "Grey",
+    "Horace",
+    "Kernos",
+    "Tifa",
+    "Voll"
+  ],
+  "entries": [
+    {
+      "name": "Luminelle",
+      "url": "/personnages/luminelle/",
+      "levels": [
+        "Familiarité",
+        "Connaissance",
+        "Connaissance",
+        "Connaissance",
+        "Connaissance",
+        "Connaissance"
+      ]
+    },
+    {
+      "name": "Rhin",
+      "url": "/personnages/rhin/",
+      "levels": [
+        "Inconnu",
+        "Connaissance",
+        "Inconnu",
+        "Inconnu",
+        "Inconnu",
+        "Inconnu"
+      ]
+    },
+    {
+      "name": "Mavren Contretemps",
+      "url": "/personnages/mavren/",
+      "levels": [
+        "Inconnu",
+        "Inconnu",
+        "Inconnu",
+        "Inconnu",
+        "Inconnu",
+        "Inconnu"
+      ]
+    }
+  ]
+}

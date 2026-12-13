@@ -1,56 +1,22 @@
 ---
-title: "Kovenwald — Livre de règles"
-layout: book
-nav_order: 1
+layout: codex
+title: Accueil
+section: accueil
 ---
-
-<p class="ev-astral-eyebrow ev-astral-intro-label">Avant-propos · Bienvenue</p>
-
-## Un monde à imaginer {#bienvenue}
-
-Evensong est un jeu de rôle qui privilégie la prise de décision et l'imagination plutôt que les mécaniques envahissantes. Bien qu'il puisse être joué sur table, je recommande l'utilisation du système dédié à Foundry VTT, à moins que vous n'appréciiez vraiment de lancer les *cling cling gobelins pierre qui brille*. Je ne vous juge pas.
-
-Si ce site a été réalisé avec l'aide de l'intelligence artificielle, tout comme le système Foundry VTT qui l'accompagne, les idées, les longues réflexions autour des règles et les douleurs à la mâchoire qui ont accompagné mes nuits de travail sont, quant à elles, bel et bien les miennes.
-
-Evensong est un projet que je souhaite avant tout partager et que chacun pourra s'approprier.
-
-La bannière du site Evensong d’origine représente Luminelle, un PNJ issu de mon reboot de Kovenwald, mon setting « bébé », comme j'aime à l'appeler.
-
-Vous pouvez dès à présent vous aventurer dans le sommaire pour découvrir le fonctionnement du jeu, ses règles et les réflexions qui ont guidé sa conception. Le système d'ancres vous y emmènera plus vite que des kobolds qui auraient vexé leur maître dragon.
-
-Si vous souhaitez toutefois en savoir davantage sur Evensong, Kovenwald, Nevrione et l'histoire de ce projet abandonné, repris, de nouveau abandonné, puis finalement arrivé jusqu'ici, vous pouvez poursuivre votre lecture [**ici**]({{ '/de-monde-en-monde/' | relative_url }}).
-
-Il y a certainement beaucoup à raconter, quelques digressions à prévoir et probablement bien trop de parenthèses. Mais après tout, ce qui compte, c'est l'idée partagée.
-
-> **Règles en développement.** Les conventions expérimentales sont signalées ; elles pourront évoluer après les essais.
-
-## Commencer à jouer
-
-- [Principes du jeu](#principes-du-jeu) — comprendre les jets et la concentration.
-- [Créer un personnage](#creer-un-personnage) — attributs et création.
-- [Ressources et repos](#ressources-et-repos) — PV, PC et Destin.
-- [Combat](#combat) — initiative, déplacements, attaques et défenses.
-- [Équipement](#equipement-et-aptitudes) — arsenal et catalogue de préparation.
-- [Voyager](#voyage) — exploration, rencontres et repos en voyage.
-
-{% include chapters/principes-du-jeu.md %}
-
-{% include chapters/creer-un-personnage.md %}
-
-{% include chapters/ressources-et-repos.md %}
-
-{% include chapters/preparation-et-progression.md %}
-
-{% include chapters/combat.md %}
-
-{% include chapters/attaques-et-defenses.md %}
-
-{% include chapters/conditions-et-elements.md %}
-
-{% include chapters/destin-et-fin-de-destinee.md %}
-
-{% include chapters/arsenal.md %}
-
-{% include chapters/voyage.md %}
-
-{% include glossary.html %}
+<section class="hero" aria-labelledby="welcome">
+  <img src="{{ '/assets/images/kovenwald-logo.svg' | relative_url }}?v=2" width="549" height="128" alt="Kovenwald">
+  <p class="eyebrow">Bible du monde · Carnet de campagne</p>
+  <h1 id="welcome">Bienvenue à Kovenwald</h1>
+  <p>Ce site est la mémoire de vos voyages. Retrouvez les figures rencontrées, les lieux explorés, les factions et les objets découverts ; suivez également vos relations, vos projets et le butin du groupe au fil de la campagne.</p>
+</section>
+<section class="pitch">
+  <h2>Un monde façonné par les sorcières</h2>
+  <p>Kovenwald est un monde façonné par les sorcières. Chacune a créé un royaume marqué par ses désirs, ses peurs et ses obsessions, laissant son histoire inscrite jusque dans les paysages. Aujourd’hui, ces terres continuent d’évoluer sous le poids de leurs héritages. Dans une campagne de Kovenwald, vous incarnerez des voyageurs venus d’horizons différents, chacun poursuivant un objectif personnel tandis que vous traverserez d’étranges royaumes et découvrirez les histoires, les conflits et les secrets laissés par leurs créatrices.</p>
+  <p><a href="{{ '/monde/' | relative_url }}">Découvrir le monde</a></p>
+</section>
+<h2>Explorer le carnet</h2>
+<div class="cards">
+{% for item in site.data.codex_nav %}{% unless item.id == 'accueil' %}
+  <article class="entry-card shortcut"><i class="ra ra-{{ item.icon }}" aria-hidden="true"></i><h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3></article>
+{% endunless %}{% endfor %}
+</div>

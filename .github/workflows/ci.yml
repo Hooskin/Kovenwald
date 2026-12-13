@@ -21,8 +21,8 @@ jobs:
       - name: Build with Jekyll
         run: bundle exec jekyll build
 
-      - name: Check continuous book and legacy links
-        run: python3 .github/scripts/check-book.py
+      - name: Check codex structure and links
+        run: python3 .github/scripts/check-codex.py
 
-      - name: Check character creation calculator
-        run: node .github/scripts/check-creation.cjs
+      - name: Check codex JavaScript syntax
+        run: node --check assets/js/kovenwald-codex.js

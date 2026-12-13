@@ -1,26 +1,31 @@
 title: Kovenwald
-description: Livre de règles et ressources de jeu.
+description: Bible du monde et carnet de campagne.
 theme: just-the-docs
-
 url: https://hooskin.github.io
 baseurl: /Kovenwald
-
 lang: fr
-
 color_scheme: kovenwald
-
-search_enabled: true
-
-search:
-  heading_level: 4
-
-heading_anchors: true
-
-nav_enabled: true
-
-back_to_top: true
-back_to_top_text: "Retour en haut"
-
-# Contributor instructions are not part of the player-facing rulebook.
+search_enabled: false
+collections:
+  personnages:
+    output: true
+    permalink: /personnages/:name/
+  lieux:
+    output: true
+    permalink: /lieux/:name/
+  factions:
+    output: true
+    permalink: /factions/:name/
+  objets:
+    output: true
+    permalink: /objets/:name/
+# Le manuel hérité n'est pas publié. Les fichiers sources restent dans Git.
 exclude:
   - AGENTS.md
+  - DESIGN.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - docs
+  - simulateur.md
+  - de-monde-en-monde.md
