@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Edith",
+    "subject": "Écriture d’un livre sur les manières d’extorquer des informations",
+    "summary": "8 heures de travail consignées, aucune percée réussie. La progression et le prérequis matériel restent à vérifier.",
+    "status": "En cours"
+  },
+  {
+    "name": "Horace",
+    "subject": "Écriture d’un livre (sujet à confirmer)",
+    "summary": "16 heures de travail consignées. La progression exacte et le sujet de l’ouvrage restent à confirmer.",
+    "status": "À confirmer"
+  }
+]

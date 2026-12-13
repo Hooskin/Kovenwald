@@ -23,14 +23,6 @@ Sources techniques : [Just the Docs — personnalisation](https://just-the-docs.
 
 ## Mise en page
 
-Espacements 4, 8, 12, 16, 24, 32, 48, 64 px ; rayons discrets ; liens identifiables ; focus visible ; filets, emblèmes et ornements astraux discrets. Objectif WCAG 2.2 AA, à vérifier par tests réels (zoom, clavier, lecteur d'écran, contrastes et reflow).
+Bible du monde : navigation par rubriques, collections Jekyll, cartes à étiquettes, fiches individuelles et tableaux de suivi. Espacements en rem, largeur de lecture limitée, polices locales, focus visible, filtres non indispensables à l'accès au contenu. Pas de mode sombre global ajouté. RPG Awesome local (glyphes vérifiés dans la feuille CSS du dépôt). Validation navigateur et accessibilité complète à effectuer.
 
-La charte concerne le site de règles, pas l'interface Foundry VTT.
-
-## Mode lecture
-
-Le livre de règles est assemblé sur une seule page depuis les fragments Markdown dans `_includes/chapters/`. Un sommaire permanent apparaît sur ordinateur ; le tiroir de recherche et navigation s'ouvre toujours par une languette latérale et se superpose au texte, sans modifier la largeur ni la position de lecture. Les ancres sont stables, le chapitre actif suit le défilement, et une recherche locale indexe les sections du livre. Le volet est accessible au clavier (Échap, gestion du focus et préférence de réduction des animations) ; sans JavaScript, le sommaire reste visible en haut de page. La préface est une page distincte. Les anciennes URLs de chapitres redirigent vers les ancres principales. La validation visuelle et les tests d'accessibilité sur navigateur restent nécessaires.
-
-## Iconographie partagée avec Foundry VTT
-
-RPG Awesome repris du dépôt evensong-vtt ; glyphes identiques à `scripts/hud-data.mjs` et `scripts/condition-library.mjs`. Losanges libres, garantis, réussis, échoués et bloqués, avec la palette claire de `styles/theme.css`, marques de réussite/échec et libellés accessibles. Les icônes décoratives sont masquées aux lecteurs d’écran ; les libellés textuels restent présents. Les includes `rule-icon.html` et `rule-slot.html` permettent de réutiliser les composants dans les chapitres. Les valeurs et effets des règles ne sont pas modifiés.
+Sources supplémentaires : https://jekyllrb.com/docs/collections/ ; https://jekyllrb.com/docs/datafiles/ ; https://jekyllrb.com/docs/configuration/options/ ; https://github.com/nagoshiashumari/Rpg-Awesome .

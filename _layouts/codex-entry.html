@@ -1,0 +1,6 @@
+---
+layout: codex
+---
+<p><a href="{{ page.back | relative_url }}">← Retour au répertoire</a></p>
+<div class="entry-heading"><i class="ra ra-{{ page.icon }}" aria-hidden="true"></i>{% for tag in page.tags %}<span class="tag">{{ tag | escape }}</span>{% endfor %}</div>
+{{ content }}

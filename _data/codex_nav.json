@@ -1,0 +1,68 @@
+[
+  {
+    "title": "Accueil",
+    "url": "/",
+    "id": "accueil",
+    "icon": "book"
+  },
+  {
+    "title": "Le monde",
+    "url": "/monde/",
+    "id": "monde",
+    "icon": "compass"
+  },
+  {
+    "title": "Personnages",
+    "url": "/personnages/",
+    "id": "personnages",
+    "icon": "player"
+  },
+  {
+    "title": "Lieux",
+    "url": "/lieux/",
+    "id": "lieux",
+    "icon": "castle-flag"
+  },
+  {
+    "title": "Factions",
+    "url": "/factions/",
+    "id": "factions",
+    "icon": "tower"
+  },
+  {
+    "title": "Objets et indices",
+    "url": "/objets/",
+    "id": "objets",
+    "icon": "gem"
+  },
+  {
+    "title": "Relations",
+    "url": "/relations/",
+    "id": "relations",
+    "icon": "two-hearts"
+  },
+  {
+    "title": "Projets",
+    "url": "/projets/",
+    "id": "projets",
+    "icon": "hourglass"
+  },
+  {
+    "title": "Butin",
+    "url": "/butin/",
+    "id": "butin",
+    "icon": "key"
+  },
+  {
+    "title": "Downtime et événements",
+    "url": "/downtime/",
+    "id": "downtime",
+    "icon": "scroll-unfurled"
+  },
+  {
+    "title": "Règles",
+    "url": "/regles/",
+    "id": "regles",
+    "icon": "book"
+  }
+]
