@@ -5,7 +5,7 @@ back: /personnages/
 permalink: /personnages/rhin/
 title: "Rhin"
 summary: "Un tabaxi débordant d’ambition qui rêve de devenir le meilleur artiste de Kovenwald."
-tags: ["Artiste"]
+tags: ["Troupe de l’Oiseau Moqueur"]
 icon: player
 order: 2
 ---

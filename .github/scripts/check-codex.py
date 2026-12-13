@@ -74,6 +74,13 @@ assert not list(root.rglob('evensong-*'))
 assert not (root/'docs').exists()
 directory = (root/'personnages/index.html').read_text(encoding='utf-8')
 assert directory.count('<details class="entry-disclosure">') == 7
+assert directory.count('class="relation-card"') == 18
+assert 'Présentation issue du Campaign Frame' not in (root/'monde/index.html').read_text(encoding='utf-8')
+assert not (root/'relations/index.html').exists()
+assert 'Rumeurs</span>' not in directory
+assert 'Palais de Jade' in directory
+assert 'Troupe de l’Oiseau Moqueur' in directory
+assert '<h1>Objets</h1>' in (root/'objets/index.html').read_text(encoding='utf-8')
 assert 'C’est une bien curieuse créature que Luminelle' in directory
 assert 'Abichéla' in directory
 assert '<div class="entry-expanded">' in directory
@@ -85,4 +92,5 @@ for row in relations['entries']:
     assert len(row['levels']) == len(relations['players'])
     assert set(row['levels']) <= allowed
     assert (root/row['url'].strip('/')/'index.html').is_file()
+    assert (root/row['url'].strip('/')/'index.html').read_text(encoding='utf-8').count('class="relation-card"') == 6
 print("Codex : pages, liens, glyphes, relations et exclusions vérifiés.")

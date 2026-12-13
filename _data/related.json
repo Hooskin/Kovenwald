@@ -3,16 +3,16 @@
     [
       "La Troupe de l’Oiseau Moqueur",
       "/factions/troupe/"
-    ],
-    [
-      "Relations",
-      "/relations/"
     ]
   ],
   "/factions/troupe/": [
     [
       "Luminelle",
       "/personnages/luminelle/"
+    ],
+    [
+      "Rhin",
+      "/personnages/rhin/"
     ]
   ],
   "/personnages/silas/": [
@@ -59,6 +59,12 @@
     [
       "Tareisa",
       "/personnages/tareisa/"
+    ]
+  ],
+  "/personnages/rhin/": [
+    [
+      "La Troupe de l’Oiseau Moqueur",
+      "/factions/troupe/"
     ]
   ]
 }

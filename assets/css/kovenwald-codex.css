@@ -19,3 +19,6 @@
 .entry-permalink{font-size:.92rem;margin-top:1rem!important}
 .entry-disclosure[open] .directory-title{color:var(--primary)}
 @media(max-width:760px){.entry-expanded{padding-left:.65rem}}
+
+/* Ordinal relationship levels; no private numeric scores. */
+.npc-relations{margin:1.75rem 0 1.25rem;padding-top:1rem;border-top:1px solid #c8b9bd}.npc-relations h2{font-size:1.55rem!important;margin:0 0 .85rem!important}.npc-relations h2 i{font-size:1.05rem;color:var(--primary);margin-right:.25rem}.relation-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:.65rem}.relation-card{display:flex;flex-direction:column;gap:.22rem;min-width:0;padding:.65rem .8rem;background:var(--surface);border:1px solid #c8b9bd;border-radius:4px}.relation-name{font-weight:700;color:var(--heading)}.relation-level{font-size:.9rem;color:var(--muted)}.relation-steps{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:.35rem 0 .1rem}.relation-steps span{height:5px;border-radius:2px;background:#d7c9cd}.relation-steps span.reached{background:var(--primary)}.relation-empty{color:var(--muted);font-size:.95rem}

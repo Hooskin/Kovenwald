@@ -3,5 +3,6 @@ layout: codex
 ---
 <div class="entry-heading"><i class="ra ra-{{ page.icon }}" aria-hidden="true"></i>{% for tag in page.tags %}<span class="tag">{{ tag | escape }}</span>{% endfor %}</div>
 {{ content }}
+{% if page.section == 'personnages' %}{% include npc-relations.html url=page.url %}{% endif %}
 {% assign related = site.data.related[page.url] %}{% if related %}<section class="related"><h2>Pages associées</h2><ul>{% for link in related %}<li><a href="{{ link[1] | relative_url }}">{{ link[0] | escape }}</a></li>{% endfor %}</ul></section>{% endif %}
 <p class="back"><a href="{{ page.back | relative_url }}">← Retour au répertoire</a></p>

@@ -1,0 +1,15 @@
+{% assign relation = site.data.relations.entries | where: 'url', include.url | first %}
+<section class="npc-relations" aria-label="Relations">
+<h2><i class="ra ra-two-hearts" aria-hidden="true"></i> Relations</h2>
+{% if relation %}
+{% assign levels = "Inconnu|Connaissance|Familiarité|Confiance|Confidence|Attachement|Lien profond" | split: "|" %}
+<div class="relation-grid">
+{% for player in site.data.relations.players %}
+  {% assign level = relation.levels[forloop.index0] %}
+  {% assign rank = 0 %}
+  {% for name in levels %}{% if name == level %}{% assign rank = forloop.index0 %}{% endif %}{% endfor %}
+  <div class="relation-card"><span class="relation-name">{{ player | escape }}</span><span class="relation-level">{{ level | escape }}</span><span class="relation-steps" aria-hidden="true">{% for step in (1..6) %}<span{% if step <= rank %} class="reached"{% endif %}></span>{% endfor %}</span></div>
+{% endfor %}
+</div>
+{% else %}<p class="relation-empty">Aucune relation renseignée pour le moment.</p>{% endif %}
+</section>

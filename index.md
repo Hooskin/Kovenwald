@@ -17,4 +17,4 @@ permalink: /
 </section>
 <section class="home-links">
 <h2>Explorer le monde</h2><p>Consultez <a href="{{ '/monde/' | relative_url }}?v=3">le monde</a>, les <a href="{{ '/personnages/' | relative_url }}">personnages rencontrés</a> et les <a href="{{ '/lieux/' | relative_url }}">lieux découverts</a>.</p>
-<h2>Suivre la campagne</h2><p>Retrouvez les <a href="{{ '/relations/' | relative_url }}">relations</a>, les <a href="{{ '/projets/' | relative_url }}">projets</a>, le <a href="{{ '/butin/' | relative_url }}">butin</a> et les <a href="{{ '/downtime/' | relative_url }}">événements entre les séances</a>.</p></section>
+<h2>Suivre la campagne</h2><p>Retrouvez les <a href="{{ '/projets/' | relative_url }}">projets</a>, le <a href="{{ '/butin/' | relative_url }}">butin</a> et les <a href="{{ '/downtime/' | relative_url }}">événements entre les séances</a>.</p></section>

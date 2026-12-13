@@ -38,19 +38,12 @@
     "collection": "factions"
   },
   {
-    "title": "Objets et indices",
+    "title": "Objets",
     "url": "/objets/",
     "id": "objets",
     "icon": "gem",
     "group": "Encyclopédie",
     "collection": "objets"
-  },
-  {
-    "title": "Relations",
-    "url": "/relations/",
-    "id": "relations",
-    "icon": "two-hearts",
-    "group": "Carnet de campagne"
   },
   {
     "title": "Projets",

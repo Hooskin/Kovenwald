@@ -5,7 +5,7 @@ back: /personnages/
 permalink: /personnages/ancienne-sorciere-du-ble/
 title: "Abichéla — L’ancienne Sorcière du Blé"
 summary: "Selon les rumeurs, Abichéla, la précédente Sorcière du Blé, aurait été assassinée ; les circonstances restent inconnues."
-tags: ["Sorcière","Rumeurs"]
+tags: ["Sorcière"]
 icon: hood
 order: 6
 ---
