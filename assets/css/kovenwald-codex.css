@@ -29,3 +29,6 @@
 /* Nuit permanente : garder des contrastes lisibles et les contrôles natifs sombres. */
 .construction-notice{margin:1.75rem 0!important;padding:1rem 1.15rem;border-left:3px solid #cb8b32;background:var(--surface);color:var(--heading);font-family:var(--title);font-size:1.5rem;font-weight:600}
 @media print{:root{color-scheme:light;--paper:#fff;--surface:#f3f0f3;--ink:#221c26;--heading:#542d40;--primary:#92233d;--muted:#534653;--line:#756476}body{background:#fff;color:var(--ink)}.tag{background:#eee5e8;color:var(--heading)}}
+
+/* Information permanente, distincte des rubriques de campagne. */
+.sidebar{display:flex;flex-direction:column}.sidebar-legal{margin-top:auto;padding:1rem .5rem .25rem;border-top:1px solid #54465a;color:var(--muted);font-size:.85rem;line-height:1.45;overflow-wrap:anywhere}.sidebar-legal p{margin:0 0 .55rem}.sidebar-legal a{display:inline-block;color:var(--primary);padding:.25rem 0}.sidebar .tree{margin-bottom:1.5rem}

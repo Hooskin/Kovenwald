@@ -13,6 +13,11 @@
 {% endif %}{% endif %}</li>{% endfor %}</ul></details>{% endfor %}
 {% assign rules = site.data.codex_nav | where: 'id','regles' | first %}{% include codex-nav-link.html item=rules %}
 </nav>
+<div class="sidebar-legal" aria-label="Informations et confidentialité">
+  <p>Archives de campagne · Consultation gratuite.</p>
+  <p>Aucun suivi ajouté par Kovenwald. GitHub Pages conserve les adresses IP des visiteurs à des fins de sécurité.</p>
+  <a href="{{ '/mentions-legales/' | relative_url }}"{% if page.url == '/mentions-legales/' %} aria-current="page"{% endif %}>Mentions légales et confidentialité</a>
+</div>
 <script type="application/json" id="search-index">[
 {% for item in site.data.codex_nav %}{% assign target = item.url | relative_url %}{% if item.id == 'accueil' or item.id == 'monde' %}{% assign target = target | append: '?v=3' %}{% endif %}{"title":{{ item.title | jsonify }},"url":{{ target | jsonify }},"text":{{ item.group | jsonify }}},{% endfor %}
 {% for item in site.data.codex_nav %}{% if item.collection and item.construction != true %}{% assign kind = item.collection %}{% assign docs = site[kind] %}{% for doc in docs %}{"title":{{ doc.title | jsonify }},"url":{{ doc.url | relative_url | jsonify }},"text":{{ doc.summary | append: ' ' | append: doc.content | strip_html | jsonify }},"tags":{{ doc.tags | jsonify }},"group":{{ kind | capitalize | jsonify }}},{% endfor %}{% endif %}{% endfor %}

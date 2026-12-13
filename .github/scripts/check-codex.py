@@ -52,6 +52,8 @@ for p in root.rglob('*.html'):
             indexed = any(e['title'] == doc['title'] and e['url'] == '/Kovenwald' + doc['permalink'] for e in entries)
             assert indexed == (kind not in construction), (p, doc['source'])
     assert '<meta name="color-scheme" content="dark">' in html, p
+    assert 'class="sidebar-legal"' in html and 'GitHub Pages conserve les adresses IP' in html, p
+    assert '/Kovenwald/mentions-legales/' in html, p
     assert all(e['url'].startswith('/Kovenwald/') for e in entries), p
     assert not any('evensong' in e['url'].lower() for e in entries), p
     assert 'Encyclopédie' in html and 'Carnet de campagne' in html, p
