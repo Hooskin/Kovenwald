@@ -31,6 +31,7 @@ def parse(p):
 css = Path("assets/rpg-awesome/css/rpg-awesome.min.css").read_text()
 collections = {name: collection(name) for name in ('personnages','factions','lieux','objets')}
 npcs = collections['personnages']
+construction = {item['id'] for item in nav if item.get('construction')}
 routes = [x['url'] for x in nav] + ['/mentions-legales/']
 for url in routes:
     assert (root / url.strip('/') / 'index.html').is_file(), url
@@ -46,9 +47,11 @@ for p in root.rglob('*.html'):
     index = re.search(r'<script type="application/json" id="search-index">\s*(.*?)\s*</script>', html, re.S)
     assert index, p
     entries = json.loads(index.group(1))
-    for docs in collections.values():
+    for kind, docs in collections.items():
         for doc in docs:
-            assert any(e['title'] == doc['title'] and e['url'] == '/Kovenwald' + doc['permalink'] for e in entries), (p, doc['source'])
+            indexed = any(e['title'] == doc['title'] and e['url'] == '/Kovenwald' + doc['permalink'] for e in entries)
+            assert indexed == (kind not in construction), (p, doc['source'])
+    assert '<meta name="color-scheme" content="dark">' in html, p
     assert all(e['url'].startswith('/Kovenwald/') for e in entries), p
     assert not any('evensong' in e['url'].lower() for e in entries), p
     assert 'Encyclopédie' in html and 'Carnet de campagne' in html, p
@@ -64,9 +67,14 @@ for p in root.rglob('*.html'):
         dest = root / unquote(u.path[len('/Kovenwald/'):])
         if dest.is_dir(): dest = dest / 'index.html'
         assert dest.is_file(), (p,link)
-for docs in collections.values():
+for kind, docs in collections.items():
     for doc in docs:
         assert page_path(doc['permalink']).is_file(), doc['source']
+        if kind in construction:
+            assert '<p class="construction-notice">En construction</p>' in page_path(doc['permalink']).read_text(encoding="utf-8"), doc['source']
+for item in nav:
+    if item.get('construction'):
+        assert '<p class="construction-notice">En construction</p>' in page_path(item['url']).read_text(encoding="utf-8"), item['id']
 for path in ['AGENTS.md','DESIGN.md','simulateur/index.html','de-monde-en-monde/index.html','docs/combat/index.html']:
     assert not (root/path).exists(), path
 logo = (root/'assets/images/kovenwald-logo.svg').read_bytes()

@@ -10,7 +10,7 @@ icon: player
 order: 2
 sessions: ["Session I — La Troupe","Session II — Préparation"]
 trivia:
-- " Rhin a été le personnage qui a déterminé à quel point je voulais casser l'identité des « clichés » autour de ce compagnon saltimbanque aux multiples talents, ce personnage n'en a aucun et évoque une pitié proche de la détresse malgré son grand optimisme. Il est, pour moi, la représentation de cette version de Kovenwald, ridicule et fortement hilarant. "
+  - "Rhin est le personnage qui a déterminé à quel point je voulais casser les clichés du compagnon saltimbanque aux multiples talents. Ce personnage n’en a aucun et inspire une pitié proche de la détresse, malgré son grand optimisme. Il représente pour moi cette version de Kovenwald, à la fois ridicule et profondément hilarante."
 ---
 
 Rhin est un tabaxi qui nourrit une ambition fort modeste, du moins à ses propres yeux : devenir le plus grand artiste de Kovenwald.

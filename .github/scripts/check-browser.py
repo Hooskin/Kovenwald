@@ -91,6 +91,11 @@ with TemporaryDirectory() as temp:
             desktop.locator(".tree").get_by_role("link",name="Le monde",exact=True).click()
             expect(desktop).to_have_url(url+"monde/?v=3")
             expect(desktop.locator("h1")).to_have_text("Le monde")
+            for item in json.loads(Path("_data/codex_nav.json").read_text(encoding="utf-8")):
+                if item.get("construction"):
+                    desktop.goto(url + item["url"].strip("/") + "/")
+                    expect(desktop.locator(".construction-notice")).to_have_text("En construction")
+            expect(desktop.locator("body")).to_have_css("background-color", "rgb(25, 21, 30)")
             desktop.locator(".brand").click()
             expect(desktop.locator("h1")).to_have_text("Bienvenue à Kovenwald")
             assert not errors, errors

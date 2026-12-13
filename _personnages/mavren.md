@@ -10,7 +10,7 @@ icon: player
 order: 3
 sessions: ["Session II — Préparation"]
 trivia:
-- "Mavren était une blague, c'était un peu le concept des baddies à dire que tu n'as pas de classes parce que tu clignes des yeux, mais j'ai voulu rendre ça plus .. poussé avec sa manie d'observer la façon de marcher de tout le monde. Finallement c'est un foot fetish avec des extras steps. Ba dum tss."
+  - "Mavren était à l’origine une blague. C’était un peu le concept des baddies qui te disent que tu n’as pas de classe parce que tu clignes des yeux, mais j’ai voulu pousser l’idée plus loin avec sa manie d’observer la façon de marcher de tout le monde. Finalement, c’est un foot fetish avec des extra steps. Ba dum tss."
 ---
 
 Mavren Contretemps est une barde orque qui parcourt les routes de Kovenwald en quête de nouvelles mélodies.

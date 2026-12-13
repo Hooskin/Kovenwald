@@ -11,7 +11,8 @@
     "url": "/monde/",
     "id": "monde",
     "icon": "compass",
-    "group": "Encyclopédie"
+    "group": "Encyclopédie",
+    "construction": true
   },
   {
     "title": "Personnages",
@@ -27,7 +28,8 @@
     "id": "lieux",
     "icon": "castle-flag",
     "group": "Encyclopédie",
-    "collection": "lieux"
+    "collection": "lieux",
+    "construction": true
   },
   {
     "title": "Factions",
@@ -35,7 +37,8 @@
     "id": "factions",
     "icon": "tower",
     "group": "Encyclopédie",
-    "collection": "factions"
+    "collection": "factions",
+    "construction": true
   },
   {
     "title": "Objets",
@@ -43,34 +46,39 @@
     "id": "objets",
     "icon": "gem",
     "group": "Encyclopédie",
-    "collection": "objets"
+    "collection": "objets",
+    "construction": true
   },
   {
     "title": "Projets",
     "url": "/projets/",
     "id": "projets",
     "icon": "hourglass",
-    "group": "Carnet de campagne"
+    "group": "Carnet de campagne",
+    "construction": true
   },
   {
     "title": "Butin",
     "url": "/butin/",
     "id": "butin",
     "icon": "key",
-    "group": "Carnet de campagne"
+    "group": "Carnet de campagne",
+    "construction": true
   },
   {
     "title": "Downtime et événements",
     "url": "/downtime/",
     "id": "downtime",
     "icon": "scroll-unfurled",
-    "group": "Carnet de campagne"
+    "group": "Carnet de campagne",
+    "construction": true
   },
   {
     "title": "Règles",
     "url": "/regles/",
     "id": "regles",
     "icon": "book",
-    "group": ""
+    "group": "",
+    "construction": true
   }
 ]
