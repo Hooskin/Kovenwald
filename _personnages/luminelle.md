@@ -11,10 +11,10 @@ order: 1
 sessions: ["Session I — La Troupe","Session II — Préparation"]
 trivia:
 - "Luminelle a été le premier personnage entièrement conçu pour cette campagne, elle est aussi la source de la direction artistique et scénaristique de la campagne."
-- "Le nom Luminelle, vient au départ du nom «Lucy» qui par la suite est devenu «Lumy» pour enfin finir en Luminelle.
-- "Mon choix de l'avoir surnommé l'Oiseau-Moqueur vient du fait que j'ai eu la musique « Mockingbird » de Eminem quand je dessinais son allure.
-- "Le choix du masque de lapin est inspiré d'un design que j'ai réalisé pour mon amie Lucy il y a très longtemps.
-- "Luminelle au départ était un personnage de fond et portait le nom de « Conteur »
+- "Le nom Luminelle, vient au départ du nom «Lucy» qui par la suite est devenu «Lumy» pour enfin finir en Luminelle."
+- "Mon choix de l'avoir surnommé l'Oiseau-Moqueur vient du fait que j'ai eu la musique « Mockingbird » de Eminem quand je dessinais son allure."
+- "Le choix du masque de lapin est inspiré d'un design que j'ai réalisé pour mon amie Lucy il y a très longtemps. "
+- "Luminelle au départ était un personnage de fond et portait le nom de « Conteur » "
 ---
 
 Aussi appelée l’Oiseau-Moqueur, Luminelle mène une troupe de vagabonds et de saltimbanques sur les routes de Kovenwald. Elle veille sur ses compagnons avec la tendresse d’une mère pour ses petits.
