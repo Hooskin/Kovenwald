@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title | escape }} — Evensong</title>
+<title>{{ page.title | escape }} — {{ site.title | escape }}</title>
 <meta name="robots" content="noindex">
 {% assign destination = '/' | relative_url | append: '#' | append: page.book_anchor %}
 <link rel="canonical" href="{{ '/' | absolute_url }}">
 <meta http-equiv="refresh" content="0;url={{ destination | escape }}">
+  {% include head_custom.html %}
 </head>
 <body>
 <p>Ce chapitre fait désormais partie du livre de règles en une seule page.</p>

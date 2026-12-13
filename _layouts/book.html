@@ -7,18 +7,19 @@ layout: table_wrappers
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
-  <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-default.css' | relative_url }}?v=kovenwald-1">
   <link rel="stylesheet" href="{{ '/assets/rpg-awesome/css/rpg-awesome.min.css' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/evensong-book.css' | relative_url }}?v=voyage-1">
-  <link rel="stylesheet" href="{{ '/assets/css/evensong-astral.css' | relative_url }}?v=voyage-1">
-  <link rel="stylesheet" href="{{ '/assets/css/evensong-editorial.css' | relative_url }}?v=arsenal-01">
-  <link rel="stylesheet" href="{{ '/assets/css/evensong-glossary.css' | relative_url }}?v=2">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-book.css' | relative_url }}?v=kovenwald-1">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-astral.css' | relative_url }}?v=kovenwald-1">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-editorial.css' | relative_url }}?v=kovenwald-1">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-glossary.css' | relative_url }}?v=kovenwald-1">
   <script defer src="{{ '/assets/js/evensong-book.js' | relative_url }}"></script>
   <script defer src="{{ '/assets/js/evensong-glossary.js' | relative_url }}?v=3"></script>
   <script defer src="{{ '/assets/js/evensong-combat-guide.js' | relative_url }}"></script>
   <link rel="stylesheet" href="{{ '/assets/css/evensong-typography.css' | relative_url }}?v=voyage-1">
-  <link rel="stylesheet" href="{{ '/assets/css/evensong-arsenal.css' | relative_url }}?v=2">
+  <link rel="stylesheet" href="{{ '/assets/css/evensong-arsenal.css' | relative_url }}?v=kovenwald-1">
   <script defer src="{{ '/assets/js/evensong-arsenal.js' | relative_url }}?v=2"></script>
+  {% include head_custom.html %}
 </head>
 <body class="ev-book ev-astral ev-astral-rulebook" id="top">
   <a class="skip-to-main" href="#main-content">Aller au contenu</a>
@@ -29,7 +30,7 @@ layout: table_wrappers
   <div class="ev-drawer-shade" aria-hidden="true"></div>
   <aside class="ev-drawer" id="ev-drawer" aria-label="Sommaire du livre">
     <div class="ev-drawer-top">
-      <p class="ev-drawer-brand">Evensong</p>
+      <p class="ev-drawer-brand">Kovenwald</p>
       <p class="ev-drawer-label">Livre de règles</p>
       <button class="ev-drawer-close" id="ev-drawer-close" type="button" hidden aria-label="Fermer le sommaire">×</button>
     </div>

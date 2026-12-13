@@ -1,11 +1,11 @@
-# AGENTS.md — Collaborer sur Evensong
+# AGENTS.md — Collaborer sur Kovenwald
 
 À lire intégralement avant toute intervention dans ce dépôt. Ces consignes s'adressent aux assistants IA et aux contributeurs techniques. Elles ne constituent pas les règles du jeu.
 
 ## 1. Périmètre et autorité
 
 - Evensong est un jeu de rôle créé par Hooskin. L'auteur décide des règles, de l'équilibrage et de la direction artistique. L'assistant est un partenaire de réflexion, de rédaction et d'implémentation, pas un coauteur qui décide seul.
-- Ce dépôt public, `Hooskin/Evensong`, contient le livre de règles destiné aux joueurs : https://hooskin.github.io/Evensong/
+- Ce dépôt public, `Hooskin/Kovenwald`, est issu du modèle `Hooskin/Evensong`. URL configurée : https://hooskin.github.io/Kovenwald/. Les règles et textes hérités d’Evensong ne deviennent pas des règles spécifiques à Kovenwald par simple changement graphique. Ne pas modifier le dépôt d’origine ni le VTT.
 - Le système Foundry VTT vit dans un autre dépôt, `Hooskin/evensong-vtt`. Ne jamais le modifier pour répercuter une règle du site sans demande explicite. Une différence entre les deux n'autorise pas une synchronisation spontanée.
 - Lire les sources actuelles de la branche `main` avant de répondre sur l'existant ou de modifier quoi que ce soit. Ne pas traiter une ancienne conversation, un brouillon, une proposition ou ce fichier comme une source plus récente que les règles validées.
 - Si une règle est ambiguë ou si deux sources se contredisent, exposer précisément le conflit. Ne pas trancher silencieusement.
@@ -18,6 +18,13 @@
 - Si l'auteur demande ce que font For The King I ou II, vérifier les sources pertinentes (version, jeu, objet exact, conditions de déblocage, coût et effet). Séparer les données du jeu des adaptations proposées pour Evensong. Ne jamais inventer une référence ou une statistique pour conforter une intuition.
 - Ne pas reposer une question déjà résolue. Demander un arbitrage uniquement lorsqu'un choix réellement non décidé empêche de poursuivre, ou présenter une proposition clairement identifiée comme telle.
 - Pas de promesses de travail futur ni de résultat de test inventé. Rendre compte de ce qui a réellement été fait.
+
+### Recherche et vérification documentaire obligatoires
+
+- Avant toute implémentation ou décision technique significative, effectuer des recherches externes pertinentes ; ne jamais dépendre uniquement des connaissances internes de l’assistant ou de suppositions.
+- Privilégier les documentations officielles, les sources primaires, les spécifications et les références faisant autorité. Vérifier la compatibilité avec les versions installées des dépendances et recouper les décisions importantes.
+- Consigner les sources consultées et justifier les choix importants. Distinguer les faits vérifiés, les hypothèses, les limites et les résultats de tests. Ne pas inventer d’API, de configuration, de fonctionnalité ou de dépendance.
+- Si une information fiable ne peut être obtenue, signaler explicitement la limite avant de poursuivre la partie concernée. Ne pas présenter une vérification documentaire comme un test d’exécution.
 
 ## 3. Conception, validation, publication
 
@@ -88,11 +95,11 @@ Le site utilise Jekyll, Just the Docs et GitHub Pages. Il s'agit d'un livre cont
 
 ### Style à préserver
 
-- Direction validée : « Les Archives astrales », inspiration Lodestone de FFXIV. Conserver le logo et les éléments graphiques de l'auteur, la navigation bleu nuit, le papier perle, les accents vieil or et azur. Pas de rebranding spontané.
+- Direction de Kovenwald : conserver le logo SVG fourni par l’auteur sans retouche, navigation anthracite/bordeaux, papier chaud, accents carmin, ocre et argent. Voir DESIGN.md pour les contrastes et les sources. Pas de rebranding spontané.
 - Polices locales Cormorant Garamond (titres) et Source Sans 3 (texte), sans remplacement ni nouveau chargement externe injustifié.
 - Échelle commune en rem, racine 100 % même sur mobile : 40 px titre de page, 32 chapitre, 26 section, 22 sous-section/carte, 18 texte courant, 16 détails/cartes/infobulles/sommaire, 14 légendes et informations secondaires (à 16 px de référence). Interligne courant 1,65, détail 1,6. Réutiliser les variables `--ev-type-*` et `--ev-leading-*`, ne pas accumuler des tailles arbitraires. Vérifier la cascade CSS, notamment les sélecteurs hérités avec !important.
 - Les icônes RPG Awesome locales sont celles utilisées pour les attributs, conditions et illustrations. Vérifier qu'un glyphe existe avant de l'utiliser. Ne pas ajouter d'icône systématique dans le texte courant. Les diamants des exemples de slots restent sobres, sans glyphe d'attribut interne.
-- Les termes du glossaire sont en vieil or foncé (#765c2c), sans icônes dans le texte courant ni soulignement permanent. Garder les infobulles, les icônes dans leur en-tête, les liens vers la règle complète et le fonctionnement tactile/clavier. Maintenir les `definitionScopes` pour supprimer les auto-définitions inutiles.
+- Les termes du glossaire sont en ocre foncé (#69420f), sans icônes dans le texte courant ni soulignement permanent. Garder les infobulles, les icônes dans leur en-tête, les liens vers la règle complète et le fonctionnement tactile/clavier. Maintenir les `definitionScopes` pour supprimer les auto-définitions inutiles.
 - Arsenal et préparation : onglets indépendants, une catégorie visible à la fois, nombre d'objets par catégorie, pas de saut de page au clic. Conserver les ancres, la recherche dans tout le catalogue, les liens directs et la consultation sans JavaScript / à l'impression. Ne pas remettre toutes les cartes dans une longue liste affichée par défaut.
 - Pour toute nouvelle présentation, réutiliser les composants existants avant d'en créer. Une maquette demandée n'est pas une autorisation de déployer une refonte.
 

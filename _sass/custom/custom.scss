@@ -1,13 +1,13 @@
 :root {
-  --ev-background: #F3F6F8;
-  --ev-surface: #E5EEF4;
-  --ev-mist: #C5DCEB;
-  --ev-turquoise: #91CDD2;
-  --ev-primary: #31658D;
-  --ev-text: #30485E;
-  --ev-border: #B3C9D8;
-  --ev-text-secondary: #536B7E;
-  --ev-selection: #B4DCE9;
+  --ev-background: #faf7f4;
+  --ev-surface: #f0e9e7;
+  --ev-mist: #e4d7da;
+  --ev-turquoise: #cb324f;
+  --ev-primary: #92233d;
+  --ev-text: #29232a;
+  --ev-border: #96838b;
+  --ev-text-secondary: #625760;
+  --ev-selection: #e4d7da;
 }
 body { color: var(--ev-text); background: var(--ev-background); }
 .main-content { overflow-wrap: break-word; }
