@@ -84,6 +84,15 @@ assert 'Troupe de l’Oiseau Moqueur' in directory
 assert '<h1>Objets</h1>' in (root/'objets/index.html').read_text(encoding='utf-8')
 assert 'C’est une bien curieuse créature que Luminelle' in directory
 assert 'Abichéla' in directory
+assert directory.count('<details class="npc-relations npc-disclosure">') == 7
+assert directory.count('<details class="npc-trivia npc-disclosure">') == 7
+assert directory.count('Apparitions dans les sessions') == 7
+for slug in ['luminelle','rhin','mavren','silas','tareisa','ancienne-sorciere-du-ble','711226']:
+    npc = (root/'personnages'/slug/'index.html').read_text(encoding='utf-8')
+    assert '<details class="npc-relations npc-disclosure">' in npc
+    assert '<details class="npc-trivia npc-disclosure">' in npc
+    assert 'Apparitions dans les sessions' in npc
+    assert 'class="session-list"' in npc or 'Aucune apparition renseignée.' in npc
 assert '<div class="entry-expanded">' in directory
 assert 'id="welcome">Bienvenue à Kovenwald' in home
 assert '<h1>Le monde</h1>' in (root/'monde/index.html').read_text(encoding='utf-8')

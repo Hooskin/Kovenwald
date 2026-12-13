@@ -1,0 +1,15 @@
+{% include npc-relations.html url=include.npc.url %}
+<section class="npc-sessions">
+  <h2>Apparitions dans les sessions</h2>
+  {% if include.npc.sessions and include.npc.sessions.size > 0 %}
+  <ul class="session-list">{% for session in include.npc.sessions %}<li>{{ session | escape }}</li>{% endfor %}</ul>
+  {% else %}<p>Aucune apparition renseignée.</p>{% endif %}
+</section>
+<details class="npc-trivia npc-disclosure">
+  <summary>Trivia</summary>
+  <div class="npc-disclosure-body">
+    {% if include.npc.trivia and include.npc.trivia.size > 0 %}
+    <ul class="trivia-list">{% for fact in include.npc.trivia %}<li>{{ fact | escape }}</li>{% endfor %}</ul>
+    {% else %}<p class="relation-empty">Pas de trivia...</p>{% endif %}
+  </div>
+</details>

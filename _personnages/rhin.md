@@ -8,6 +8,8 @@ summary: "Un tabaxi débordant d’ambition qui rêve de devenir le meilleur art
 tags: ["Troupe de l’Oiseau Moqueur"]
 icon: player
 order: 2
+sessions: ["Session I — La Troupe","Session II — Préparation"]
+trivia: []
 ---
 
 Rhin est un tabaxi qui nourrit une ambition fort modeste, du moins à ses propres yeux : devenir le plus grand artiste de Kovenwald.

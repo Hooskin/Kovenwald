@@ -8,6 +8,8 @@ summary: "Dite l’Oiseau-Moqueur, cette fée dirige une troupe itinérante dont
 tags: ["Troupe de l’Oiseau Moqueur","Fée","Sorcière"]
 icon: player
 order: 1
+sessions: ["Session I — La Troupe","Session II — Préparation"]
+trivia: []
 ---
 
 Aussi appelée l’Oiseau-Moqueur, Luminelle mène une troupe de vagabonds et de saltimbanques sur les routes de Kovenwald. Elle veille sur ses compagnons avec la tendresse d’une mère pour ses petits.
