@@ -9,7 +9,8 @@ tags: ["Sorcière"]
 icon: hood
 order: 5
 sessions: ["Session II — Préparation (mention)"]
-trivia: []
+trivia:
+- "Visuellement le concept de Tareisa a été inspiré d'un vieux moulin et d'une corne d'abondance, l'idée était d'avoir une enfant qui n'appartient pas au monde extravageant qu'on lui avait assigné."
 ---
 
 Tareisa est la jeune Sorcière qui règne sur les Plaines des Herbes Dorées depuis le Palais du Vagabond. On raconte qu’elle aurait hérité des pouvoirs de la précédente Sorcière du Blé alors qu’elle n’était encore qu’une enfant.
