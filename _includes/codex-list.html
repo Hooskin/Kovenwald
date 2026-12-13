@@ -1,5 +1,21 @@
 {% assign entries = include.entries | sort: 'order' %}
 {% if entries.size > 0 %}
 <div class="filters" data-filters hidden><label>Filtrer les fiches <input data-search type="search" placeholder="Nom, description…"></label><label>Étiquette <select data-tag><option value="">Toutes</option></select></label><p data-result role="status"></p></div>
-<div class="directory">{% for entry in entries %}<article class="directory-row" data-card><h2><i class="ra ra-{{ entry.icon }}" aria-hidden="true"></i> <a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h2><p>{{ entry.summary | escape }}</p><div class="tags">{% for tag in entry.tags %}<span class="tag" data-label="{{ tag | escape }}">{{ tag | escape }}</span>{% endfor %}</div></article>{% endfor %}</div>
+<div class="directory">
+{% for entry in entries %}
+<article class="directory-row" data-card>
+  <details class="entry-disclosure">
+    <summary class="entry-summary">
+      <span class="directory-title"><i class="ra ra-{{ entry.icon }}" aria-hidden="true"></i> {{ entry.title | escape }}</span>
+      <span class="directory-preview">{{ entry.summary | escape }}</span>
+      <span class="tags">{% for tag in entry.tags %}<span class="tag" data-label="{{ tag | escape }}">{{ tag | escape }}</span>{% endfor %}</span>
+    </summary>
+    <div class="entry-expanded">
+      {{ entry.content | markdownify }}
+      <p class="entry-permalink"><a href="{{ entry.url | relative_url }}">Ouvrir la fiche de {{ entry.title | escape }}</a></p>
+    </div>
+  </details>
+</article>
+{% endfor %}
+</div>
 {% else %}<p class="notice">{{ include.empty | escape }}</p>{% endif %}

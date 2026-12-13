@@ -35,9 +35,10 @@ for p in root.rglob('*.html'):
     page = parse(p)
     assert page.h1 == 1, (p, page.h1)
     html = p.read_text(encoding="utf-8")
-    assert 'name="kovenwald-layout" content="wiki-2"' in html, p
-    assert 'class="brand" href="/Kovenwald/"' in html, p
-    assert 'class="tree-link" href="/Kovenwald/"' in html, p
+    assert 'name="kovenwald-layout" content="wiki-3"' in html, p
+    assert 'class="brand" href="/Kovenwald/?v=3"' in html, p
+    assert 'class="tree-link" href="/Kovenwald/?v=3"' in html, p
+    assert 'class="tree-link" href="/Kovenwald/monde/?v=3"' in html, p
     index = re.search(r'<script type="application/json" id="search-index">\s*(.*?)\s*</script>', html, re.S)
     assert index, p
     entries = json.loads(index.group(1))
@@ -71,6 +72,13 @@ assert 'id="welcome">Bienvenue à Kovenwald' in home
 assert 'kovenwald-logo.svg?v=2' in home
 assert not list(root.rglob('evensong-*'))
 assert not (root/'docs').exists()
+directory = (root/'personnages/index.html').read_text(encoding='utf-8')
+assert directory.count('<details class="entry-disclosure">') == 7
+assert 'C’est une bien curieuse créature que Luminelle' in directory
+assert 'Abichéla' in directory
+assert '<div class="entry-expanded">' in directory
+assert 'id="welcome">Bienvenue à Kovenwald' in home
+assert '<h1>Le monde</h1>' in (root/'monde/index.html').read_text(encoding='utf-8')
 relations = json.loads(Path('_data/relations.json').read_text())
 allowed = {'Inconnu','Connaissance','Familiarité','Confiance','Confidence','Attachement','Lien profond'}
 for row in relations['entries']:
