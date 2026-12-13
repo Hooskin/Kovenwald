@@ -4,7 +4,7 @@
 .ev-astral .ev-arsenal-tabs a>span:not(.ev-rule-icon){min-width:0;overflow-wrap:break-word}
 .ev-astral .ev-arsenal-tabs a .ev-rule-icon{flex:none;color:inherit}
 .ev-astral .ev-arsenal-tabs a small{margin-left:auto;font-size:var(--ev-type-small);font-weight:400;color:inherit;opacity:.85}
-.ev-astral .ev-book-content .ev-arsenal-tabs a:hover{background:#dce7ec;color:var(--ev-astral-heading)}
+.ev-astral .ev-book-content .ev-arsenal-tabs a:hover{background:#e4d7da;color:var(--ev-astral-heading)}
 .ev-astral .ev-book-content .ev-arsenal-tabs a[aria-selected="true"]{background:var(--ev-astral-side);border-color:var(--ev-astral-metal);box-shadow:inset 0 -3px 0 var(--ev-astral-metal);color:var(--ev-astral-top-ink)}
 .ev-astral .ev-arsenal-tabs a:focus-visible{outline:2px solid var(--ev-astral-metal);outline-offset:3px}
 .ev-astral [data-arsenal-heading][hidden],.ev-astral [data-arsenal-panel][hidden]{display:none!important}
@@ -18,6 +18,6 @@
 .ev-astral .ev-preparation-card .ev-weapon-heading{min-height:0;align-items:flex-start;flex-wrap:wrap}
 .ev-astral .ev-preparation-card .ev-weapon-heading strong{min-width:0;flex:1 1 7rem}
 .ev-astral .ev-preparation-cost{font-size:var(--ev-type-detail);font-weight:600;white-space:nowrap;color:var(--ev-astral-gold-ink);padding:.15rem .4rem;border:1px solid var(--ev-astral-metal);background:var(--ev-astral-paper);margin-left:auto}
-.ev-astral .ev-preparation-card p{font-size:var(--ev-type-detail);line-height:var(--ev-leading-detail);margin:.65rem 0 0;padding-top:.65rem;border-top:1px solid #d5dfe2}
+.ev-astral .ev-preparation-card p{font-size:var(--ev-type-detail);line-height:var(--ev-leading-detail);margin:.65rem 0 0;padding-top:.65rem;border-top:1px solid #d1c2c7}
 @media(max-width:370px){.ev-astral .ev-preparation-tabs{grid-template-columns:minmax(0,1fr)}}
 @media print{.ev-astral [data-preparation-heading][hidden]{display:block!important}.ev-astral [data-preparation-panel][hidden]{display:grid!important}}

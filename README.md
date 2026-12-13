@@ -1,9 +1,9 @@
-# Evensong
+# Kovenwald
 
-Evensong est un jeu de rôle maison présenté par Hooskin. Son site est un support de consultation gratuit et non commercial pour les joueurs.
+Ce dépôt reprend le site du jeu de rôle Evensong de Hooskin comme modèle technique et lui applique l’identité graphique de Kovenwald. Les règles et textes hérités restent ceux d’Evensong tant qu’une adaptation n’a pas été validée.
 
-- [Livre de règles](https://hooskin.github.io/Evensong/)
-- [Mentions légales, conditions d’utilisation et confidentialité](https://hooskin.github.io/Evensong/mentions-legales/)
+- [Livre de règles](https://hooskin.github.io/Kovenwald/)
+- [Mentions légales, conditions d’utilisation et confidentialité](https://hooskin.github.io/Kovenwald/mentions-legales/)
 
 ## Droits et licences
 

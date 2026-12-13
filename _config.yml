@@ -1,13 +1,13 @@
-title: Evensong
-description: De monde en monde, un même refrain.
+title: Kovenwald
+description: Livre de règles et ressources de jeu.
 theme: just-the-docs
 
 url: https://hooskin.github.io
-baseurl: /Evensong
+baseurl: /Kovenwald
 
 lang: fr
 
-color_scheme: evensong
+color_scheme: kovenwald
 
 search_enabled: true
 

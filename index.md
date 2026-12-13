@@ -1,5 +1,5 @@
 ---
-title: "Evensong — Livre de règles"
+title: "Kovenwald — Livre de règles"
 layout: book
 nav_order: 1
 ---
@@ -14,7 +14,7 @@ Si ce site a été réalisé avec l'aide de l'intelligence artificielle, tout co
 
 Evensong est un projet que je souhaite avant tout partager et que chacun pourra s'approprier.
 
-Quant à la bannière qui vous accueille, elle représente Luminelle, un PNJ issu de mon reboot de Kovenwald, mon setting « bébé », comme j'aime à l'appeler.
+La bannière du site Evensong d’origine représente Luminelle, un PNJ issu de mon reboot de Kovenwald, mon setting « bébé », comme j'aime à l'appeler.
 
 Vous pouvez dès à présent vous aventurer dans le sommaire pour découvrir le fonctionnement du jeu, ses règles et les réflexions qui ont guidé sa conception. Le système d'ancres vous y emmènera plus vite que des kobolds qui auraient vexé leur maître dragon.
 

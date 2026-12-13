@@ -3,7 +3,7 @@ nav_exclude: true
 search_exclude: true
 ---
 
-# Charte numérique Evensong
+# Charte numérique Kovenwald
 
 ## Typographie
 
@@ -13,7 +13,13 @@ Polices variables WOFF2, sous-ensemble latin (français compris), hébergées lo
 
 ## Palette
 
-Direction validée : **Les Archives astrales**, maquette HTML 01, inspirée du Lodestone. Fond #DCE4E9 ; papier #F8F9F6 ; surface #EAF1F2 ; bleu nuit #172B3B ; sommaire #223A4C ; bandeaux #20394C → #315B72 ; métal #A78C57 ; texte #293D4B ; titres #203E56 ; lien #245B79 ; bordures #A8B8C2. Ornements astraux et contrastes renforcés.
+Logo fourni par l’auteur : `assets/images/kovenwald-logo.svg` (557 × 136), noir, carmin #CB324F, ocre #CB8B32 et argent #D1D1D6. La version d’origine est conservée ; l’emblème circulaire isolé sert de favicon et de marque de navigation.
+
+Palette d’interface proposée à partir du logo : fond #E6DFE0 ; papier #FAF7F4 ; surface #F0E9E7 ; anthracite #211B22 ; sommaire #33242E ; bandeaux #442231 → #74243A ; carmin fonctionnel #92233D ; ocre foncé #69420F ; accent métallique #A06A26 ; texte #29232A ; titres #70213A ; bordures #96838B. Les couleurs sémantiques de réussite, échec et conditions sont conservées.
+
+Contrastes calculés (WCAG 2.2, couleurs opaques) : texte/papier 14,38:1 ; lien/papier 7,78:1 ; lien/surface 6,92:1 ; glossaire/papier 8,24:1 ; texte clair/anthracite 15,43:1 ; argent/sommaire 9,63:1 ; texte clair/bandeau bordeaux 9,34:1 ; accent clair/bandeau 6,29:1 ; bordure/papier 3,33:1. Ces mesures ne valent pas audit de conformité. Le thème existant associe navigation sombre et lecture claire ; aucun sélecteur de mode sombre global n’est ajouté.
+
+Sources techniques : [Just the Docs — personnalisation](https://just-the-docs.com/docs/customization/), [Jekyll — filtres Liquid](https://jekyllrb.com/docs/liquid/filters/), [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/), [MDN img](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img), [MDN rel](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/rel). Versions du dépôt : Jekyll 4.4.1 et Just the Docs 0.12.0, inchangées.
 
 ## Mise en page
 
