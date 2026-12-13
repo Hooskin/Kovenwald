@@ -27,7 +27,10 @@
 
 ## Modifications et vérifications
 
-- Lire les fichiers concernés au même HEAD ; travailler sur une branche dédiée pour une refonte et ouvrir une PR, sans fusion non demandée. Utiliser un commit atomique, vérifier le SHA attendu, ne jamais forcer ni écraser les modifications concurrentes.
+- Le récapitulatif et les éventuelles validations de périmètre se font dans la conversation avec l’auteur, pas dans GitHub. Une fois la demande courante ou la roadmap validée, l’assistant prend en charge les commits, les pull requests, les vérifications, la fusion et le déclenchement du déploiement sans exiger une nouvelle validation manuelle sur GitHub.
+- Pour une refonte importante, présenter la roadmap avant toute modification et attendre sa validation. Pour une modification courante explicitement demandée, intervenir directement dans le périmètre demandé.
+- Lire les fichiers concernés au même HEAD ; travailler sur une branche dédiée pour une refonte et ouvrir une PR. Utiliser un commit atomique, vérifier le SHA attendu, ne jamais forcer ni écraser les modifications concurrentes.
+- Fusionner uniquement si les vérifications pertinentes et la CI du dernier commit réussissent et si aucun conflit ni décision non résolue ne subsiste. En cas d’échec, corriger dans le périmètre validé ou signaler le blocage ; ne pas contourner les protections. Les décisions ambiguës sur le lore ou la divulgation d’informations restent soumises à l’auteur.
 - Conserver les liens stables, adapter les tests au périmètre validé, actualiser les versions de cache des assets. Ne pas changer les dépendances, licences ou paramètres GitHub sans raison.
 - Exécuter si possible `bundle exec jekyll build`, `python3 .github/scripts/check-codex.py` et `node --check assets/js/kovenwald-codex.js`. Vérifier CI, liens, responsive (320 px), zoom, clavier, filtres, lecture sans JS et impression. Distinguer commit, CI, déploiement et contrôle visuel réel.
 - Rendre compte des tests non effectués, des limites, des choix non imposés et des incohérences sans inventer de résultat.
