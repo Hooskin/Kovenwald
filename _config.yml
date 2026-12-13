@@ -1,11 +1,8 @@
 title: Kovenwald
 description: Bible du monde et carnet de campagne.
-theme: just-the-docs
 url: https://hooskin.github.io
 baseurl: /Kovenwald
 lang: fr
-color_scheme: kovenwald
-search_enabled: false
 collections:
   personnages:
     output: true
@@ -19,13 +16,12 @@ collections:
   objets:
     output: true
     permalink: /objets/:name/
-# Le manuel hérité n'est pas publié. Les fichiers sources restent dans Git.
+# Les documents de contribution ne sont pas publiés.
 exclude:
   - AGENTS.md
   - DESIGN.md
   - README.md
   - Gemfile
   - Gemfile.lock
-  - docs
-  - simulateur.md
-  - de-monde-en-monde.md
+  - vendor
+  - LICENSE

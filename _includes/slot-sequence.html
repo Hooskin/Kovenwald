@@ -1,1 +1,0 @@
-<span class="ev-slot-sequence" role="img" aria-label="{{ include.label | escape }}">{% assign states = include.states | split: ',' %}{% for state in states %}{% include rule-slot.html state=state glyph=include.glyph plain=true %}{% endfor %}</span>

@@ -1,25 +1,13 @@
 'use strict';
-const controls = document.querySelector('[data-filters]');
-const cards = [...document.querySelectorAll('[data-card]')];
-if (controls && cards.length) {
-  const search = controls.querySelector('[data-search]');
-  const tag = controls.querySelector('[data-tag]');
-  const result = controls.querySelector('[data-result]');
-  const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-  // Build options from the rendered labels (works with all Liquid collection shapes).
-  const labels = [...new Set(cards.flatMap(card => [...card.querySelectorAll('[data-label]')].map(el => el.dataset.label)))].sort((a,b)=>a.localeCompare(b,'fr'));
-  tag.replaceChildren(new Option('Toutes',''),...labels.map(label=>new Option(label,label)));
-  const update = () => {
-    let count = 0;
-    for (const card of cards) {
-      const match = normalize(card.textContent).includes(normalize(search.value)) && (!tag.value || [...card.querySelectorAll('[data-label]')].some(el=>el.dataset.label===tag.value));
-      card.hidden = !match;
-      if (match) count++;
-    }
-    result.textContent = count + (count === 1 ? ' fiche' : ' fiches');
-  };
-  search.addEventListener('input',update);
-  tag.addEventListener('change',update);
-  controls.hidden = false;
-  update();
+const normalize=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+const menu=document.querySelector('.menu-toggle'), sidebar=document.querySelector('#sidebar'), narrow=matchMedia('(max-width:760px)');
+function syncMenu(){menu.hidden=!narrow.matches;sidebar.hidden=narrow.matches;menu.setAttribute('aria-expanded',String(!sidebar.hidden));}
+if(menu&&sidebar){syncMenu();narrow.addEventListener('change',syncMenu);menu.addEventListener('click',()=>{sidebar.hidden=!sidebar.hidden;menu.setAttribute('aria-expanded',String(!sidebar.hidden));});}
+const globalSearch=document.querySelector('[data-global-search]');
+if(globalSearch){
+ const index=JSON.parse(document.querySelector('#search-index').textContent), input=document.querySelector('#global-search'), results=document.querySelector('#search-results'), status=document.querySelector('#search-status');
+ const update=()=>{const terms=normalize(input.value).split(/\s+/).filter(Boolean);results.replaceChildren();if(!terms.length){status.textContent='';return;}const matches=index.filter(item=>terms.every(term=>normalize([item.title,item.text,item.group,...(item.tags||[])].join(' ')).includes(term)));status.textContent=matches.length+' résultat'+(matches.length===1?'':'s');for(const item of matches.slice(0,30)){const li=document.createElement('li'),a=document.createElement('a'),small=document.createElement('small');a.href=item.url;a.textContent=item.title;small.textContent=item.group||'Kovenwald';li.append(a,small);results.append(li);}if(matches.length>30)status.textContent+=' — 30 affichés, préciser la recherche';};
+ input.addEventListener('input',update);input.addEventListener('keydown',e=>{if(e.key==='Escape'){input.value='';update();}});globalSearch.hidden=false;
 }
+const controls=document.querySelector('[data-filters]'), cards=[...document.querySelectorAll('[data-card]')];
+if(controls&&cards.length){const search=controls.querySelector('[data-search]'),tag=controls.querySelector('[data-tag]'),result=controls.querySelector('[data-result]');const labels=[...new Set(cards.flatMap(c=>[...c.querySelectorAll('[data-label]')].map(e=>e.dataset.label)))].sort((a,b)=>a.localeCompare(b,'fr'));tag.replaceChildren(new Option('Toutes',''),...labels.map(l=>new Option(l,l)));const update=()=>{let count=0;for(const card of cards){const match=normalize(card.textContent).includes(normalize(search.value))&&(!tag.value||[...card.querySelectorAll('[data-label]')].some(e=>e.dataset.label===tag.value));card.hidden=!match;if(match)count++;}result.textContent=count+(count===1?' fiche':' fiches');};search.addEventListener('input',update);tag.addEventListener('change',update);controls.hidden=false;update();}

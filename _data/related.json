@@ -1,0 +1,64 @@
+{
+  "/personnages/luminelle/": [
+    [
+      "La Troupe de l’Oiseau Moqueur",
+      "/factions/troupe/"
+    ],
+    [
+      "Relations",
+      "/relations/"
+    ]
+  ],
+  "/factions/troupe/": [
+    [
+      "Luminelle",
+      "/personnages/luminelle/"
+    ]
+  ],
+  "/personnages/silas/": [
+    [
+      "Chasseurs de sorcières",
+      "/factions/chasseurs-de-sorcieres/"
+    ]
+  ],
+  "/factions/chasseurs-de-sorcieres/": [
+    [
+      "Silas",
+      "/personnages/silas/"
+    ]
+  ],
+  "/lieux/rainleaf/": [
+    [
+      "Plaines des Herbes Dorées",
+      "/lieux/plaines-des-herbes-dorees/"
+    ]
+  ],
+  "/lieux/palais-du-vagabond/": [
+    [
+      "Plaines des Herbes Dorées",
+      "/lieux/plaines-des-herbes-dorees/"
+    ]
+  ],
+  "/lieux/plaines-des-herbes-dorees/": [
+    [
+      "Rainleaf",
+      "/lieux/rainleaf/"
+    ],
+    [
+      "Palais du Vagabond",
+      "/lieux/palais-du-vagabond/"
+    ]
+  ],
+  "/personnages/tareisa/": [
+    [
+      "Ancienne Sorcière du Blé",
+      "/personnages/ancienne-sorciere-du-ble/"
+    ]
+  ],
+  "/personnages/ancienne-sorciere-du-ble/": [
+    [
+      "Tareisa",
+      "/personnages/tareisa/"
+    ]
+  ]
+}
