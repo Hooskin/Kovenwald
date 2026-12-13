@@ -10,4 +10,8 @@ icon: hood
 order: 5
 ---
 
-On raconte que la jeune Sorcière du Blé a récemment hérité du pouvoir de sa devancière ; son âge suscite des interrogations parmi les habitants.
+Tareisa est la jeune Sorcière qui règne sur les Plaines des Herbes Dorées depuis le Palais du Vagabond. On raconte qu’elle aurait hérité des pouvoirs de la précédente Sorcière du Blé alors qu’elle n’était encore qu’une enfant.
+
+Si certains habitants voient en elle une figure sacrée, d’autres se demandent si de si jeunes épaules peuvent porter le poids de tout un royaume.
+
+Les circonstances de son accession au pouvoir demeurent entourées de rumeurs.
